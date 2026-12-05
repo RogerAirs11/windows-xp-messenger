@@ -1,0 +1,50 @@
+{
+  "green-hill-after-school": {
+    "frames": 224,
+    "matchesPriorGameLayerAtEveryBeat": 52,
+    "players": {
+      "g": {
+        "projectedNearElbowAngleRangeDegrees": [
+          107.5,
+          115.5
+        ],
+        "maxWristErrorStagePx": 0.0597,
+        "stillHipAndSeatAcrossAllFrames": true,
+        "differentHeadPoses": 169
+      },
+      "p": {
+        "projectedNearElbowAngleRangeDegrees": [
+          104.0,
+          107.8
+        ],
+        "maxWristErrorStagePx": 0.1105,
+        "stillHipAndSeatAcrossAllFrames": true,
+        "differentHeadPoses": 173
+      }
+    }
+  },
+  "one-more-crate": {
+    "frames": 224,
+    "matchesPriorGameLayerAtEveryBeat": 287,
+    "players": {
+      "g": {
+        "projectedNearElbowAngleRangeDegrees": [
+          106.9,
+          111.4
+        ],
+        "maxWristErrorStagePx": 0.0572,
+        "stillHipAndSeatAcrossAllFrames": true,
+        "differentHeadPoses": 168
+      },
+      "p": {
+        "projectedNearElbowAngleRangeDegrees": [
+          108.4,
+          118.2
+        ],
+        "maxWristErrorStagePx": 0.0782,
+        "stillHipAndSeatAcrossAllFrames": true,
+        "differentHeadPoses": 188
+      }
+    }
+  }
+}

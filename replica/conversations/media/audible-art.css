@@ -1,0 +1,52 @@
+/* An intrinsic one-row conversation rail. Category controls sit BESIDE the film rather
+   than buying an extra row, even when the formatting bar or buddy picture is open. */
+.imwin .im-audibles{--au-ink:38px;display:grid;grid-template-columns:minmax(76px,min(32%,114px)) minmax(0,1fr);align-items:center;flex:0 0 auto;height:auto;min-height:0;padding:0;gap:0;border-block:1px solid #bab9ae}
+.imwin .im-audibles .au-striphead{box-sizing:border-box;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:17px 15px;align-items:center;gap:1px 3px;padding:0 3px;height:auto;min-width:0}
+.imwin .im-audibles .au-striphead .au-group{grid-area:1/1/2/3;width:100%;min-width:0;max-width:none;height:17px;font-size:10px}
+.imwin .im-audibles .au-striphead .au-more{grid-area:2/1/3/2;width:auto;min-width:0;max-width:none;height:15px;padding:0 3px;font:10px/12px var(--xpfont);color:#314b67}
+.imwin .im-audibles .au-striphead .au-more:after{content:none}
+.imwin .im-audibles .au-striphead .au-selected{grid-area:2/2/3/3;min-width:0;line-height:13px;font-size:9px}
+.imwin .im-audibles .au-row{box-sizing:content-box;flex:none;height:var(--au-ink);margin:0;padding:0;border-width:0 0 0 1px;align-items:stretch;min-width:0}
+.imwin .im-audibles .au-lane{padding:0;border:0;margin:0;scrollbar-width:none}
+@container(max-height:360px){.imwin .im-audibles{--au-ink:34px}}
+@container(max-height:297px){.imwin .im-audibles{--au-ink:30px}.imwin .im-audibles .au-striphead{grid-template-columns:minmax(0,1fr) 17px;grid-template-rows:18px;padding:0 1px;gap:1px}.imwin .im-audibles .au-striphead .au-group{grid-area:1/1}.imwin .im-audibles .au-striphead .au-more{grid-area:1/2;width:17px;padding:0;font-size:0}.imwin .im-audibles .au-striphead .au-more:after{content:'…';font-size:10px}.imwin .im-audibles .au-striphead .au-selected{display:none}}
+@container(max-height:246px){.imwin .im-audibles{--au-ink:27px}}
+.im-audibles .au-selected{text-align:left}
+.imwin .im-audibles .au-row{background:var(--au-tray,#efeee8)}
+.imwin .im-audibles .au-lane{align-items:stretch;gap:1px;position:relative;overflow:auto hidden;overscroll-behavior-x:contain}
+.au-cell,.au-preview.au-solo{isolation:isolate;position:relative;display:block;overflow:hidden;margin:0;padding:0;line-height:0;box-sizing:border-box}
+.imwin .im-audibles .au-lane .au-cell,.collection-manager .au-tiles .au-cell{flex:0 0 auto;align-self:stretch;aspect-ratio:var(--art-ratio);width:auto;min-width:0;min-height:0;max-width:none;scroll-snap-align:start;background:#fff}
+.imwin .im-audibles .au-lane .au-cell{height:100%}
+.imwin .im-audibles .au-cell .au-tile,.collection-manager .au-tiles .au-cell .au-tile{display:block;position:absolute;inset:0;width:100%;height:100%;min-width:0;max-width:none;min-height:0;max-height:none;background:#fff;border:0;border-radius:0;box-shadow:none;padding:0;margin:0;overflow:hidden;line-height:0}
+.imwin .im-audibles .au-cell .au-tile>img,.collection-manager .au-tiles .au-tile>img,.collection-manager .au-detail .au-large>img,.imwin .au-msg-play>img,.au-live-notice .au-solo>img{display:block;position:absolute;left:var(--poster-x);top:var(--poster-y);width:var(--poster-w);height:var(--poster-h);min-width:0;max-width:none;min-height:0;max-height:none;object-fit:fill;border:0;margin:0;padding:0;pointer-events:none}
+.au-preview.au-film-ready>img{visibility:hidden}
+.au-preview.au-playing video{display:block;position:absolute;inset:auto;object-fit:fill;max-width:none;max-height:none;margin:0;padding:0;pointer-events:none;z-index:1;background:transparent}
+/* A selection line is paint ABOVE the film; it never changes its content box. */
+.imwin .au-cell .au-tile:is([aria-pressed=true],:focus-visible):before,.collection-manager .au-tile:is([aria-pressed=true],:focus-visible):before{content:'';position:absolute;inset:0;z-index:2;pointer-events:none;box-shadow:inset 0 0 0 1px #7695ad}
+.au-cell:has(:focus-visible),.au-solo:focus-visible{outline:1px dotted #254967;outline-offset:-2px}
+/* fit-content grid: a one-hit search is one row tall, not a three-row white viewport.
+   The wrapping is intrinsic: narrow and wide drawings are not stretched to equal squares. */
+.collection-manager .au-tiles{display:flex;flex-flow:row wrap;align-items:flex-start;align-content:flex-start;gap:1px;flex:0 1 auto;min-height:0;max-height:none;padding:0;border:1px solid #aaa8a4;background:#eceae4;overflow:auto;scrollbar-width:thin;overscroll-behavior:contain}
+.collection-manager .au-tiles .au-cell{height:44px;align-self:flex-start}
+.collection-manager .au-tiles .cm-empty{align-self:center;width:100%;padding:9px}
+.window:has(.aud-library) .collection-manager{flex:1 1 auto;min-height:0}
+.window:has(.aud-library) .dialogbody{min-height:0}
+.collection-manager .au-detail .au-large,.imwin .au-message .au-msg-play,.au-live-notice .au-solo{display:block;position:relative;flex:0 0 auto;width:auto;height:46px;min-width:0;min-height:0;max-width:none;aspect-ratio:var(--art-ratio);box-shadow:none;border:0;border-radius:0;padding:0;background:#fff;line-height:0}
+.collection-manager .au-detail .au-large:disabled{display:none}
+.imwin .au-message .au-msg-play,.au-live-notice .au-solo{height:44px}
+/* Two sibling hit targets, one box. The button covers the last ten pixels of the
+   actual picture and never participates in sizing. No message or library badge. */
+.imwin .im-audibles .au-cell{container:poster / inline-size}
+.imwin .im-audibles .au-cell .au-cue{box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:3px;position:absolute;inset:auto 0 0;width:100%;height:10px;min-width:0;min-height:0;max-width:none;max-height:none;margin:0;padding:0;z-index:3;color:#fff;background:linear-gradient(#446e8bea,#274a66f5);border:0;border-top:1px solid #d7e9f7c9;border-radius:0;box-shadow:none;opacity:0;pointer-events:none;font:9px/9px var(--xpfont,Tahoma,sans-serif);text-shadow:0 1px #30445b}
+.au-cue>i{display:block;width:0;height:0;margin:0;padding:0;border:0;border-block:3px solid transparent;border-left:5px solid currentColor}
+.au-cue[aria-pressed=true]>i{width:5px;height:5px;border:0;background:currentColor}
+.imwin .im-audibles .au-cue:after{content:'Play'}
+.imwin .im-audibles .au-cue[aria-pressed=true]:after{content:'Stop'}
+@container poster (max-width:30px){.imwin .im-audibles .au-cue:after,.imwin .im-audibles .au-cue[aria-pressed=true]:after{content:none}}
+.au-cell .au-playing:after,.au-preview.au-solo:before,.au-preview.au-solo:after{content:none!important}
+@media(hover:hover){.imwin .im-audibles .au-cell:hover .au-cue{opacity:1;pointer-events:auto}}
+.imwin .im-audibles .au-cell:is(:has(:focus-visible),[data-touch-preview]) .au-cue{opacity:1;pointer-events:auto}
+.imwin .im-audibles .au-cell[data-touch-preview] .au-cue{height:15px}
+.imwin .im-audibles .au-cell .au-cue:is(:hover,:focus-visible){background:#25587f}
+.au-cell .au-cue:focus-visible{outline:1px dotted #fff;outline-offset:-2px}
+@media(max-height:430px){.collection-manager .au-detail .au-large{height:35px}.collection-manager .au-tiles .au-cell{height:35px}}

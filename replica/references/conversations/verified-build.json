@@ -1,0 +1,69 @@
+{
+  "files": {
+    "index.html": {
+      "bytes": 55112503,
+      "sha256": "b06b0652f1839963c78e54e515a4d88ba62d37d7e2131451b5498550fa16acab"
+    },
+    "Researched standalone export.html": {
+      "bytes": 53963724,
+      "sha256": "95559dcf6f59b70408760501f7a4fc0e841c0b648362ee5063b34cff2b02bc53"
+    },
+    "versions/researched.html (launcher)": {
+      "bytes": 387,
+      "sha256": "72f0bcf029fdad83ea7e982a166b7ae9c4330813c1c6a42a014c45fedd7eb705"
+    },
+    "versions/from-memory.html": {
+      "bytes": 1014175,
+      "sha256": "ea180f352de6fcb6ca0262fc70e9294778e4c3cec640997727c535762056a7c2"
+    },
+    "IM Window Study.pdf": {
+      "bytes": 2681930,
+      "sha256": "7e64024dc5ccf5f586b6847c45dbe42df3b41fccb9bd4bbc5ab19495c28b97cc"
+    },
+    "Peach-and-Goma-Dance-Cards.zip": {
+      "bytes": 13399553,
+      "sha256": "87bca6469795961750165986a7353e53545cae329b726294b76036559f27f5e3"
+    },
+    "Friends Messenger - Cloudflare.zip": {
+      "bytes": 38813754,
+      "sha256": "0e09460159615041683e77bf074b8bded0f481e5d2cd3187ac574e697e41ab84"
+    }
+  },
+  "illustratedStudyPages": 10,
+  "powerOnStartup": "../poweron/startup.json",
+  "nativeCanvasesFontAndMenus": "../poweron/interface.json",
+  "gripGeometry": "../poweron/grips.json",
+  "aquariumAndArcade": "../finishing/players.json",
+  "paintedShell": "../finishing/shell.json",
+  "gameArtAndTouch": "../finishing/arcade.json",
+  "gameNight": "../encore/acceptance.json",
+  "archiveMedia": "../encore/packed-media.json",
+  "sharedDrawing": "../friends/doodle-checks.json",
+  "focusedBrowserChecks": "browser-checks.json",
+  "desktopRegressionChecks": "../eras/offline-checks.json",
+  "sourceAndPackedBytes": "media-inventory.json",
+  "mediaAndLayoutBrowserChecks": [
+    "check-audibles.json",
+    "check-faces.json",
+    "check-fit.json",
+    "check-native-details.json",
+    "check-period.json",
+    "check-pictures.json",
+    "check-tabs.json",
+    "check-viewer.json"
+  ],
+  "studio": "../studio/acceptance.json",
+  "storyAndGameCards": "../studio/dance-cards.json",
+  "nativeUI": {
+    "targetedDecompilation": "native/ui-evidence.json",
+    "nativeAndFixtureCaptures": "native/wine-evidence.json",
+    "titleCallback": "native/picker-labels.json"
+  },
+  "friendsEdition": {
+    "deliveryPrivacyAndMembership": "../friends/checks.json",
+    "embeddingAndHostedAudio": "../friends/context-checks.json",
+    "publicAssets": 2196,
+    "largestAssetBytes": 2817271,
+    "deployedToProduction": false
+  }
+}

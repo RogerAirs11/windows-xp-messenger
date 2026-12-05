@@ -1,0 +1,581 @@
+{
+  "5": {
+    "dialog": 111,
+    "menu": 473,
+    "sizeDLU": [
+      365,
+      212
+    ],
+    "font": [
+      8,
+      "MS Sans Serif"
+    ],
+    "controls": [
+      {
+        "id": 584,
+        "cls": "edit",
+        "label": "",
+        "box": [
+          29,
+          21,
+          75,
+          12
+        ],
+        "style": "50810080"
+      },
+      {
+        "id": 475,
+        "cls": "combo",
+        "label": "",
+        "box": [
+          164,
+          21,
+          85,
+          63
+        ],
+        "style": "50210003"
+      },
+      {
+        "id": 629,
+        "cls": "edit",
+        "label": "",
+        "box": [
+          96,
+          168,
+          40,
+          12
+        ],
+        "style": "40800880"
+      },
+      {
+        "id": 850,
+        "cls": "combo",
+        "label": "",
+        "box": [
+          8,
+          50,
+          116,
+          77
+        ],
+        "style": "40210103"
+      },
+      {
+        "id": 851,
+        "cls": "static",
+        "label": "Add a new Mobile Friend",
+        "box": [
+          8,
+          38,
+          79,
+          8
+        ],
+        "style": "40020000"
+      },
+      {
+        "id": 853,
+        "cls": "static",
+        "label": "Edit List",
+        "box": [
+          94,
+          38,
+          30,
+          8
+        ],
+        "style": "40020000"
+      },
+      {
+        "id": 225,
+        "cls": "RICHEDIT",
+        "label": "",
+        "box": [
+          5,
+          95,
+          255,
+          25
+        ],
+        "style": "50a10044"
+      },
+      {
+        "id": 588,
+        "cls": "button",
+        "label": "&Send",
+        "box": [
+          319,
+          174,
+          33,
+          24
+        ],
+        "style": "50010001"
+      },
+      {
+        "id": 233,
+        "cls": "button",
+        "label": "&Ignore User",
+        "box": [
+          301,
+          152,
+          49,
+          14
+        ],
+        "style": "50010000"
+      },
+      {
+        "id": 590,
+        "cls": "list",
+        "label": "",
+        "box": [
+          209,
+          37,
+          59,
+          110
+        ],
+        "style": "50a10103"
+      },
+      {
+        "id": 589,
+        "cls": "SysListView32",
+        "label": "List2",
+        "box": [
+          275,
+          18,
+          85,
+          132
+        ],
+        "style": "5081401d"
+      },
+      {
+        "id": 636,
+        "cls": "edit",
+        "label": "",
+        "box": [
+          7,
+          191,
+          139,
+          14
+        ],
+        "style": "40810080"
+      },
+      {
+        "id": 637,
+        "cls": "button",
+        "label": "Ask",
+        "box": [
+          155,
+          191,
+          50,
+          14
+        ],
+        "style": "40010000"
+      },
+      {
+        "id": 586,
+        "cls": "static",
+        "label": "",
+        "box": [
+          29,
+          23,
+          100,
+          11
+        ],
+        "style": "5002000c"
+      },
+      {
+        "id": 504,
+        "cls": "static",
+        "label": "To:",
+        "box": [
+          3,
+          24,
+          10,
+          8
+        ],
+        "style": "50020000"
+      },
+      {
+        "id": 505,
+        "cls": "static",
+        "label": "Send As:",
+        "box": [
+          120,
+          24,
+          31,
+          10
+        ],
+        "style": "50020000"
+      },
+      {
+        "id": 587,
+        "cls": "static",
+        "label": "",
+        "box": [
+          164,
+          23,
+          109,
+          11
+        ],
+        "style": "40020000"
+      },
+      {
+        "id": 497,
+        "cls": "button",
+        "label": "",
+        "box": [
+          15,
+          22,
+          12,
+          11
+        ],
+        "style": "5000000b"
+      },
+      {
+        "id": 498,
+        "cls": "button",
+        "label": "",
+        "box": [
+          150,
+          22,
+          12,
+          11
+        ],
+        "style": "5000000b"
+      },
+      {
+        "id": 604,
+        "cls": "static",
+        "label": "",
+        "box": [
+          7,
+          13,
+          353,
+          1
+        ],
+        "style": "50001007"
+      },
+      {
+        "id": 33137,
+        "cls": "button",
+        "label": "Emote &User",
+        "box": [
+          149,
+          154,
+          59,
+          14
+        ],
+        "style": "40010000"
+      },
+      {
+        "id": 682,
+        "cls": "button",
+        "label": "I&M",
+        "box": [
+          273,
+          152,
+          22,
+          14
+        ],
+        "style": "40010000"
+      },
+      {
+        "id": 777,
+        "cls": "button",
+        "label": "I&nvite your friend to get Yahoo! Messenger",
+        "box": [
+          41,
+          132,
+          149,
+          15
+        ],
+        "style": "48010000"
+      },
+      {
+        "id": 605,
+        "cls": "static",
+        "label": "",
+        "box": [
+          7,
+          8,
+          353,
+          1
+        ],
+        "style": "50001007"
+      },
+      {
+        "id": 812,
+        "cls": "static",
+        "label": "Number of characters left:",
+        "box": [
+          7,
+          172,
+          88,
+          8
+        ],
+        "style": "40020000"
+      },
+      {
+        "id": 809,
+        "cls": "static",
+        "label": "Report Abuse",
+        "box": [
+          247,
+          187,
+          44,
+          8
+        ],
+        "style": "40020000"
+      }
+    ],
+    "toolbarCodeLinks": [
+      [
+        "file.bmp",
+        32900
+      ],
+      [
+        "webcam.bmp",
+        32767
+      ],
+      [
+        "voice.bmp",
+        32901
+      ],
+      [
+        "invite.bmp",
+        32902
+      ]
+    ]
+  },
+  "8": {
+    "dialog": 666,
+    "menu": 625,
+    "sizeDLU": [
+      368,
+      127
+    ],
+    "font": [
+      8,
+      "MS Shell Dlg"
+    ],
+    "controls": [
+      {
+        "id": 605,
+        "cls": "static",
+        "label": "",
+        "box": [
+          0,
+          8,
+          353,
+          1
+        ],
+        "style": "50001007"
+      },
+      {
+        "id": 475,
+        "cls": "combo",
+        "label": "",
+        "box": [
+          164,
+          58,
+          85,
+          63
+        ],
+        "style": "50210003"
+      },
+      {
+        "id": 225,
+        "cls": "RichEdit20A",
+        "label": "",
+        "box": [
+          5,
+          95,
+          255,
+          25
+        ],
+        "style": "50a10044"
+      },
+      {
+        "id": 588,
+        "cls": "button",
+        "label": "&Send",
+        "box": [
+          280,
+          94,
+          33,
+          24
+        ],
+        "style": "50010001"
+      },
+      {
+        "id": 586,
+        "cls": "static",
+        "label": "",
+        "box": [
+          36,
+          63,
+          100,
+          11
+        ],
+        "style": "4002000c"
+      },
+      {
+        "id": 505,
+        "cls": "static",
+        "label": "Send As:",
+        "box": [
+          122,
+          61,
+          31,
+          10
+        ],
+        "style": "50020000"
+      },
+      {
+        "id": 587,
+        "cls": "static",
+        "label": "",
+        "box": [
+          171,
+          63,
+          109,
+          11
+        ],
+        "style": "40020000"
+      },
+      {
+        "id": 604,
+        "cls": "static",
+        "label": "",
+        "box": [
+          7,
+          13,
+          354,
+          1
+        ],
+        "style": "50001007"
+      },
+      {
+        "id": 1112,
+        "cls": "button",
+        "label": "Search",
+        "box": [
+          305,
+          26,
+          32,
+          16
+        ],
+        "style": "40010000"
+      },
+      {
+        "id": 606,
+        "cls": "static",
+        "label": "",
+        "box": [
+          8,
+          76,
+          353,
+          1
+        ],
+        "style": "40000007"
+      }
+    ],
+    "buddyActionBitmaps": {
+      "mobile": [
+        883,
+        1,
+        20,
+        20
+      ],
+      "email": [
+        883,
+        2,
+        20,
+        20
+      ],
+      "displayImageEnabled": 953,
+      "displayImageDisabled": 900
+    },
+    "noticeStrings": [
+      11028,
+      1210,
+      114,
+      44006,
+      60001
+    ]
+  },
+  "IMWindow": {
+    "sha256": "8acd2a2248787db07fb683bdb4a80ed1e367a0a3f262c7b36813e9e0d3eec9bb",
+    "size": [
+      480,
+      500
+    ],
+    "rootMinHeight": 250,
+    "docks": {
+      "IMWnd.MainToolbarArea": {
+        "dock": "top",
+        "width": "100%",
+        "height": "57",
+        "margin": "3,2,0,3"
+      },
+      "IMWnd.DisplayImgArea": {
+        "dock": "right",
+        "height": "100%",
+        "minwidth": "102",
+        "margin": "3,3,3,3"
+      },
+      "IMWnd.BuddyDisplay": {
+        "dock": "top",
+        "minwidth": "96",
+        "minheight": "96"
+      },
+      "IMWnd.MyDisplay": {
+        "dock": "bottom",
+        "width": "48",
+        "height": "48"
+      },
+      "IMWnd.IMToolbar": {
+        "dock": "top",
+        "width": "100%",
+        "height": "24"
+      },
+      "IMWnd.InputArea": {
+        "dock": "fill",
+        "margin": "5,2,5,2"
+      },
+      "IMWnd.Send": {
+        "dock": "right",
+        "width": "50",
+        "height": "30",
+        "minwidth": "40",
+        "minheight": "25",
+        "align_y": "center"
+      },
+      "IMWnd.FormatToolbar": {
+        "dock": "bottom",
+        "width": "100%",
+        "minheight": "30",
+        "show": "hidden"
+      },
+      "IMWnd.AudibleBar": {
+        "dock": "bottom",
+        "width": "100%",
+        "minheight": "75",
+        "show": "hidden"
+      }
+    }
+  },
+  "TabbedIMHost": {
+    "sha256": "7d10fb0641a87e8a80e2141c7bffb7148fc2c9a4d4d06d3562c21be9de5eb376",
+    "size": [
+      480,
+      500
+    ],
+    "rootMinHeight": 450,
+    "docks": {
+      "TabbedIMWnd.TabControl": {
+        "dock": "bottom",
+        "width": "100%",
+        "height": "27",
+        "minwidth": "320",
+        "show": "visible"
+      }
+    }
+  }
+}

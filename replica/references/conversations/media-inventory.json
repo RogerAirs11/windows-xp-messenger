@@ -1,0 +1,77 @@
+{
+  "installed": {
+    "5": {
+      "files": 64,
+      "animated": 31,
+      "static": 33,
+      "distinctCasefoldedShortcuts": 89
+    },
+    "8": {
+      "files": 88,
+      "animated": 81,
+      "static": 7,
+      "distinctCasefoldedShortcuts": 105
+    },
+    "11": {
+      "files": 117,
+      "animated": 110,
+      "static": 7,
+      "distinctCasefoldedShortcuts": 162
+    }
+  },
+  "audibles": {
+    "sourceArchives": {},
+    "catalogIDs": 147,
+    "uniqueMovies": 146,
+    "localeCodes": [
+      "AA",
+      "CN",
+      "DE",
+      "IN",
+      "TW",
+      "UK",
+      "US"
+    ],
+    "localeCollectionPairs": 34,
+    "declaredPartial": {
+      "base.cn.emotion.1cutybear": [
+        25,
+        27
+      ],
+      "base.cn.emotion.heartmelt": [
+        34,
+        56
+      ]
+    },
+    "movieBytes": 14189258,
+    "decodedFrames": 10038,
+    "minimumAudioCorrelation": 0.98501
+  },
+  "unicode": {
+    "standard": "17.0",
+    "fullyQualified": 3944,
+    "nonemptyTiles": 3944,
+    "atlasDimensions": [
+      1536,
+      1488
+    ],
+    "atlasSHA256": "795ca1c91d3ed14811b70e1fc2a3584203d34e87fd0e785f3ddff5dac6677397"
+  },
+  "packs": {
+    "index.html": {
+      "sha256": "757a1610e91e0917c1c4a0f5d0d829ee67894367b843da770a9263eb99dc84d0",
+      "bytes": 55991519,
+      "inertMovieBlocks": 146
+    },
+    "versions/researched.html": {
+      "sha256": "c07b1eb104143f9928a6aba4c73572dba84adde7b86ad2c0e88a3c74ba3afb9c",
+      "bytes": 54842470,
+      "inertMovieBlocks": 146
+    }
+  },
+  "webExtras": {
+    "total": 2,
+    "animated": 1,
+    "countedAsInstalled": false
+  }
+}

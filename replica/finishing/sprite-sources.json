@@ -1,0 +1,46 @@
+{
+  "run": {
+    "page": "https://sonic.fandom.com/wiki/File:Sonic_run.gif",
+    "media": "https://static.wikia.nocookie.net/sonic/images/a/ad/Sonic_run.gif",
+    "originalDownloadSha256": "c8a5959daf0314c4cc2c931fca8dd6825c8b90631aba4d576954ab379f3c1f7e",
+    "decodedFrames": 4,
+    "originalSize": [
+      31,
+      36
+    ],
+    "pixelDivisor": 1
+  },
+  "walk": {
+    "page": "https://sonic.fandom.com/wiki/File:Sonic_walk.gif",
+    "media": "https://static.wikia.nocookie.net/sonic/images/7/70/Sonic_walk.gif",
+    "originalDownloadSha256": "0d26d37d7f3bd8b2c6fbb60582a223247c4df7d830388922c3903a7cf741794d",
+    "decodedFrames": 6,
+    "originalSize": [
+      168,
+      164
+    ],
+    "pixelDivisor": 4
+  },
+  "roll": {
+    "page": "https://sonic.fandom.com/wiki/File:Sonic_kaiten.gif",
+    "media": "https://static.wikia.nocookie.net/sonic/images/7/76/Sonic_kaiten.gif",
+    "originalDownloadSha256": "c13345bc4e1769e8342870d3601d0a10df386399dbb5b3bb665fb92a464c7446",
+    "decodedFrames": 1,
+    "originalSize": [
+      30,
+      29
+    ],
+    "pixelDivisor": 1
+  },
+  "ring": {
+    "page": "https://sonic.fandom.com/wiki/File:Sonic-1-2-CD-Ring.gif",
+    "media": "https://static.wikia.nocookie.net/sonic/images/5/59/Sonic-1-2-CD-Ring.gif",
+    "originalDownloadSha256": "40bf995a67b169b5f8d22f432dafdd1af70fe2461a9d7994c89633415ffd52e0",
+    "decodedFrames": 4,
+    "originalSize": [
+      18,
+      18
+    ],
+    "pixelDivisor": 1
+  }
+}

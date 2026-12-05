@@ -1,0 +1,36 @@
+{
+  "green-hill-after-school": {
+    "poses": 224,
+    "cats": {
+      "g": {
+        "opaquePadSamplesPerPose": 10900,
+        "maxBodyCrossings": 0,
+        "maxHeadCrossings": 0,
+        "largestCordOriginErrorInStagePixels": 0.0411
+      },
+      "p": {
+        "opaquePadSamplesPerPose": 10900,
+        "maxBodyCrossings": 0,
+        "maxHeadCrossings": 0,
+        "largestCordOriginErrorInStagePixels": 0.0751
+      }
+    }
+  },
+  "one-more-crate": {
+    "poses": 224,
+    "cats": {
+      "g": {
+        "opaquePadSamplesPerPose": 10597,
+        "maxBodyCrossings": 0,
+        "maxHeadCrossings": 0,
+        "largestCordOriginErrorInStagePixels": 0.0383
+      },
+      "p": {
+        "opaquePadSamplesPerPose": 10597,
+        "maxBodyCrossings": 0,
+        "maxHeadCrossings": 0,
+        "largestCordOriginErrorInStagePixels": 0.0531
+      }
+    }
+  }
+}

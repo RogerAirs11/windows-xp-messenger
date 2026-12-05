@@ -1,0 +1,26 @@
+{
+  "client": "11.5.0.228",
+  "exe_sha256": "22a9710b84873622eb1027552f3e7cc3e054ff367010149822f476a143556335",
+  "resource_dll_sha256": "f19f862b638e0546f22ddbe0595fa05d25b646a661267081819c7fc41710a1de",
+  "en_US_RT_STRING_block": 4026,
+  "resourceValues": {
+    "0xfb90": "Emoticons",
+    "0xfb91": "Recently Used",
+    "0xfb92": "No Recent Used",
+    "0xfb93": "Back",
+    "0xfb94": "Next"
+  },
+  "uiCallers": [
+    "0x559368",
+    "0x5594fe"
+  ],
+  "wrapperVA": "0x557357",
+  "callback": "SetPageText",
+  "format": "ss",
+  "literalVA": "0x87e980",
+  "actualArguments": [
+    "",
+    ""
+  ],
+  "conclusion": "The callers load localized label resources; this exact wrapper ignores its incoming pair and pushes the same UTF-16 empty literal twice. It invokes SetPageText with two empty strings. Do not paint the resource names as headings. This is a static result for this build, not an authenticated runtime capture."
+}

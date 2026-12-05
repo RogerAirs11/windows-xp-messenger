@@ -1,0 +1,241 @@
+{
+  "5.6": {
+    "file": "YPager.exe",
+    "sha256": "3310ec40b125eef71165d6c4ca41683d66bc1544a71570f80ccaa099cd41143b",
+    "shippedStrings": [
+      {
+        "term": "media\\doorbell.wav",
+        "byteOffset": 1309836,
+        "context": [
+          "%s;%d",
+          "extended smileys",
+          "szetopia",
+          "IMVironments\\Custom\\",
+          "%d,%d",
+          "IMVironments\\Local\\",
+          "media\\doorbell.wav",
+          "IM Ding Alert Sound Name",
+          "[nosound]",
+          "<pink>",
+          "<orange>",
+          "<gray>"
+        ]
+      },
+      {
+        "term": "media\\pow.wav",
+        "byteOffset": 1330032,
+        "context": [
+          "ApplicationName=",
+          "\\yupdater.exe ",
+          "YMSGR_AddressBook",
+          "media\\pow.wav",
+          "Mail Alert Sound Name",
+          "%c %s",
+          "Stock Alert Sound Name",
+          "%s - %s, %s%s",
+          "%s - %s, volume",
+          "%s - %s, %s"
+        ]
+      },
+      {
+        "term": "Friend Offline Alert Sound Name",
+        "byteOffset": 1292636,
+        "context": [
+          "skins\\",
+          "Custom Color",
+          "Friend Offline Alert Sound Name",
+          "media\\door.wav",
+          "%s%s",
+          "media\\knock.wav",
+          "Friend Online Alert Sound Name",
+          "online_mobile_user.bmp",
+          "secure_idle"
+        ]
+      },
+      {
+        "term": "Friend Online Alert Sound Name",
+        "byteOffset": 1292708,
+        "context": [
+          "skins\\",
+          "Custom Color",
+          "Friend Offline Alert Sound Name",
+          "media\\door.wav",
+          "%s%s",
+          "media\\knock.wav",
+          "Friend Online Alert Sound Name",
+          "online_mobile_user.bmp",
+          "secure_idle_user.bmp",
+          "idle_user.bmp",
+          "secure_busy_user.bmp",
+          "busy_user.bmp"
+        ]
+      },
+      {
+        "term": "media\\chimeup.wav",
+        "byteOffset": 1301424,
+        "context": [
+          "P#fM",
+          "(]d&8q",
+          "media\\chimeup.wav",
+          "IM Alert Sound Name",
+          "w`[i"
+        ]
+      }
+    ]
+  },
+  "8.0": {
+    "file": "YahooMessenger.exe",
+    "sha256": "d3c89262eec09c40ec03fbc2c24cd00ed0e3ad42fde89c3534f84300be2a2855",
+    "shippedStrings": [
+      {
+        "term": "media\\doorbell.wav",
+        "byteOffset": 3829728,
+        "context": [
+          "`?,j",
+          "HknuM",
+          "Kmedia\\doorbell.wav",
+          "IM Ding Alert Sound Name",
+          "_Ms q"
+        ]
+      },
+      {
+        "term": "media\\pow.wav",
+        "byteOffset": 3827212,
+        "context": [
+          "Media\\Call\\Ringing.wav",
+          "Recv BT Incall Alert Sound Name",
+          "media",
+          "media\\pow.wav",
+          "Recv BT Miss Call Alert Sound Name",
+          "Media\\Call\\OnCallRinging.wav",
+          "Recv BT Oncall ICW Alert Sound Name"
+        ]
+      },
+      {
+        "term": "Friend Offline Alert Sound Name",
+        "byteOffset": 3803724,
+        "context": [
+          "Yr@&i",
+          "Friend Offline Alert Sound Name",
+          "media\\door.wav",
+          "%s%s",
+          "media\\knock.wav",
+          "Friend Online Alert Sound Name",
+          "friend_offline.wav",
+          "friend_online.w"
+        ]
+      },
+      {
+        "term": "Friend Online Alert Sound Name",
+        "byteOffset": 3803796,
+        "context": [
+          "Friend Offline Alert Sound Name",
+          "media\\door.wav",
+          "%s%s",
+          "media\\knock.wav",
+          "Friend Online Alert Sound Name",
+          "friend_offline.wav",
+          "friend_online.wav",
+          "friend_toolbar.bmp",
+          "background.bmp",
+          "skins\\",
+          "skins\\Default",
+          "|:D|"
+        ]
+      },
+      {
+        "term": "media\\chimeup.wav",
+        "byteOffset": 3828800,
+        "context": [
+          "k8bO",
+          "gmedia\\chimeup.wav",
+          "IM Alert Sound Name",
+          "EnableIMV",
+          "IMVironments",
+          "Personals Alert Sound Name"
+        ]
+      }
+    ]
+  },
+  "11.5": {
+    "file": "YahooMessenger.exe",
+    "sha256": "22a9710b84873622eb1027552f3e7cc3e054ff367010149822f476a143556335",
+    "shippedStrings": [
+      {
+        "term": "media\\buzz.wav",
+        "byteOffset": 4570424,
+        "context": [
+          "XMessenger (Yahoo!)",
+          "\" -quiet",
+          "software\\Microsoft\\Windows\\CurrentVersion\\Run",
+          " loading MediaDevices dialog",
+          "media\\buzz.wav",
+          "IM Ding Alert Sound Name"
+        ]
+      },
+      {
+        "term": "media\\buzz.wav",
+        "byteOffset": 4650238,
+        "context": [
+          "xtended smileys",
+          "IMVironments\\Custom\\",
+          "IMVironments\\Local\\",
+          "Chat click user ID %s",
+          "%smedia\\%s",
+          "%simvcache\\%s\\%s",
+          "%s\\media\\buzz.wav",
+          "[nosound]",
+          "searchOut",
+          "IMScanner\\",
+          "IMScanner",
+          "next"
+        ]
+      },
+      {
+        "term": "Friend Offline Alert Sound Name",
+        "byteOffset": 4534536,
+        "context": [
+          "XFontColor",
+          "FontFace",
+          "FontSize",
+          "FontCharSet",
+          "FontPitchAndFamily",
+          "Friend Offline Alert Sound Name",
+          "friend_offline.wav",
+          "Friend Online Alert Sound Name",
+          "friend_online.wav",
+          "Alerts",
+          "skins\\",
+          "skins\\Default"
+        ]
+      },
+      {
+        "term": "Friend Online Alert Sound Name",
+        "byteOffset": 4534640,
+        "context": [
+          "FontFace",
+          "FontSize",
+          "FontCharSet",
+          "FontPitchAndFamily",
+          "Friend Offline Alert Sound Name",
+          "friend_offline.wav",
+          "Friend Online Alert Sound Name",
+          "friend_online.wav",
+          "Alerts",
+          "skins\\",
+          "skins\\Default"
+        ]
+      },
+      {
+        "term": "media\\message.wav",
+        "byteOffset": 4569592,
+        "context": [
+          "eSHELLDLL_DefView",
+          "media\\message.wav",
+          "IM Alert Sound Name",
+          "XPersonals Alert Sound Name"
+        ]
+      }
+    ]
+  }
+}

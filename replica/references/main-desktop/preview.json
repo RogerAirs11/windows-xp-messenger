@@ -1,0 +1,161 @@
+{
+  "combinedSHA256": "757a1610e91e0917c1c4a0f5d0d829ee67894367b843da770a9263eb99dc84d0",
+  "errors": [],
+  "snapshotCacheControl": "no-store, max-age=0",
+  "coldStartup": [
+    "splash",
+    "post",
+    "dmi",
+    "loader",
+    "welcome",
+    "desktop"
+  ],
+  "sizes": {
+    "11": [
+      [
+        480,
+        550,
+        {
+          "art": 38,
+          "tile": 38,
+          "lane": 38,
+          "shelf": 40,
+          "railLeft": 0,
+          "railRight": 0,
+          "railBottom": 0,
+          "railHeight": 10,
+          "belowInLane": 0,
+          "belowInShelf": 1,
+          "belowInRow": 0,
+          "badgeInside": true
+        },
+        1
+      ],
+      [
+        325,
+        331,
+        {
+          "art": 34,
+          "tile": 34,
+          "lane": 34,
+          "shelf": 36,
+          "railLeft": 0,
+          "railRight": 0,
+          "railBottom": 0,
+          "railHeight": 10,
+          "belowInLane": 0,
+          "belowInShelf": 1,
+          "belowInRow": 0,
+          "badgeInside": true
+        },
+        1
+      ],
+      [
+        303,
+        287,
+        {
+          "art": 30,
+          "tile": 30,
+          "lane": 30,
+          "shelf": 32,
+          "railLeft": 0,
+          "railRight": 0,
+          "railBottom": 0,
+          "railHeight": 10,
+          "belowInLane": 0,
+          "belowInShelf": 1,
+          "belowInRow": 0,
+          "badgeInside": true
+        },
+        1
+      ]
+    ],
+    "8": [
+      [
+        480,
+        550,
+        {
+          "art": 38,
+          "tile": 38,
+          "lane": 38,
+          "shelf": 40,
+          "railLeft": 0,
+          "railRight": 0,
+          "railBottom": 0,
+          "railHeight": 10,
+          "belowInLane": 0,
+          "belowInShelf": 1,
+          "belowInRow": 0,
+          "badgeInside": true
+        },
+        1
+      ],
+      [
+        325,
+        331,
+        {
+          "art": 30,
+          "tile": 30,
+          "lane": 30,
+          "shelf": 32,
+          "railLeft": 0,
+          "railRight": 0,
+          "railBottom": 0,
+          "railHeight": 10,
+          "belowInLane": 0,
+          "belowInShelf": 1,
+          "belowInRow": 0,
+          "badgeInside": true
+        },
+        1
+      ],
+      [
+        303,
+        287,
+        {
+          "art": 30,
+          "tile": 30,
+          "lane": 30,
+          "shelf": 32,
+          "railLeft": 0,
+          "railRight": 0,
+          "railBottom": 0,
+          "railHeight": 10,
+          "belowInLane": 0,
+          "belowInShelf": 1,
+          "belowInRow": 0,
+          "badgeInside": true
+        },
+        1
+      ]
+    ]
+  },
+  "shelfBadgeAndPixels": {
+    "11": {
+      "shelfBelowPicturePx": 1,
+      "previouslyPaddedPosterBlankRows": 0,
+      "pictureHeight": 38,
+      "separateKeyboardPreviewAndPictureSend": true,
+      "bareReplayableArtInTranscript": true
+    },
+    "8": {
+      "shelfBelowPicturePx": 1,
+      "previouslyPaddedPosterBlankRows": 0,
+      "pictureHeight": 38,
+      "separateKeyboardPreviewAndPictureSend": true,
+      "bareReplayableArtInTranscript": true
+    }
+  },
+  "stripCatalog": {
+    "entries": 147,
+    "maxArtBottomBlankRows": 1,
+    "blankRowsDistribution": {
+      "0": 113,
+      "1": 34
+    }
+  },
+  "downloadsFromSameDesktop": {
+    "green-hill-after-school.gif": "fc4bcf5f04e8125eee305d06c52001ce1656708d8e45138e900c8a70759b9ac1",
+    "one-more-crate.gif": "b48ca2f2909e5138a68fd075ff8437601d59e1246ad9e38d7bcdbcc1614a6659"
+  }
+}

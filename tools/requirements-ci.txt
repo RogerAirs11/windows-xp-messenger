@@ -1,0 +1,4 @@
+# Pillow is the sole dependency of the desktop build. The others drive browser/pixel checks.
+Pillow>=10,<14
+numpy>=1.26,<3
+playwright>=1.51,<2

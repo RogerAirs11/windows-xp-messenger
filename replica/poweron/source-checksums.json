@@ -1,0 +1,28 @@
+{
+  "offlineInputs": {
+    "C18E1013.BIN": "4999aa38645f0c553ef88297c8c7fb65f13188246e5fbcf9493076f304d4f7c6",
+    "resource-A7N8X-E0.BMP": "0aa20c6441311aa0e7e3eafe4028a487be2353e321e11da1dfecdcacfdca89f7",
+    "resource-AwardBmp.bmp": "7d6a4df96ba9b38f9a3a78f0b03bc80640971ed42ddc5bf06e529c861ce31a7e",
+    "vga.f16": "a8bad6fd78475a6bc2a05438c19207a9bb8c0f4f4099f60384e158cdc3eba580",
+    "ntoskrnl.exe": "4ee2b5d3dd61da2062e0730dca543d82f668d84ef3b90a0c6ec31a209aae268d",
+    "logonui.exe": "5a5dafb79e84c98f81d5dd99a7b780fb09e7e49e5358f3bc429a0a78ad686bb8",
+    "xp.png": "88a03d8bce533cc49a069a51ebc64f5998c7608ab04bb74c0111a74711959a98",
+    "startup.wav": "8f859ebb90247036ced11db854848abe1434dc3ffdfa5795f7c5f06db9a423d5",
+    "gen.png": "2e7ce262540a16b5243a54136d8bcf6286dda52d6b0bafc4e92a50b23096f692",
+    "Sega-Genesis-Mod1-Bare.jpg": "f196c21180fa1f00da1f2bdad31114eeca8c1193576e2fb677778a46f9fe9f6c",
+    "PlayStation-SCPH-1000-with-Controller.jpg": "cfad08ac7d6c60f4b9bf2922ae5a3ea4eef7a8c25045dc4f3f00d7746b2768f5",
+    "PSX-Original-Controller.jpg": "20fbed9ee704922e14321e931ac6d5695ac0055547969d4c97376fe6b0f61e6b",
+    "Sonic-US.jpg": "6db6cb9599b3393b42b6f48fd88c2eabbeb2146674c6490df0284198a8375a75"
+  },
+  "publishedBootArtAndSound": {
+    "award.png": "d9ad7bd78cc2a080cf8f09abfe9c4fb028dfd40b1548405eb540b461fc6ada64",
+    "blocks.png": "d793f33785ea90d58d72cd591efd6332cc9ef547494df18aed05c2245e5eeac7",
+    "halo.png": "b455664f42ff18f66328650087a54753d517035652c3d5f1cb4fa77be81853f0",
+    "loader.png": "b8e64684b4b3c598f729a87feec9537d1cad9f066cb71c4f20cd01912e5b961f",
+    "splash.png": "33aaebcde467f5cde7f9632f48472c595708006c0e0081a570d3e8eb3632fd46",
+    "startup.wav": "8f859ebb90247036ced11db854848abe1434dc3ffdfa5795f7c5f06db9a423d5",
+    "vga.png": "89899f48f4b767289d836b14deb4bfc1dd6b225807d5f603d0d998f3d0ed5b62",
+    "welcome-base.png": "36eff3e323af785da88b48f9c3ef33e424a5b7af3a4d338b3c6a5f7f1c8d8d8c",
+    "welcome-top.png": "3e2432de9b0b28adf50f933002b20b6cae4faa45fb746705c16604d2ef838b4c"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "standalone": "95559dcf6f59b70408760501f7a4fc0e841c0b648362ee5063b34cff2b02bc53",
+  "checks": [
+    "All three real sign-in forms cancel and re-enter; classic Y! progress vs moving asleep/connecting/awaking/connected artwork; no real password; decoded audio actually starts",
+    "Buzz adds a propagating current, rooted plant motion, buoyant bubbles and independently steered fish; repeat works and plays only one release-correct Ding",
+    "Original lips, fridge, crystal-ball and keepsake imagery loads and reacts to Buzz while keeping the chat usable",
+    "Offline crayons, line width, real pointer stroke, persistent page, PNG export, erase confirmation and intact chat draft",
+    "Inline category select and both wheel directions replace the tiles immediately with no dialog or send; sent and playing card wrappers are transparent on a themed transcript",
+    "Sign out closes only that demo edition\u2019s chats; remembered automatic sign-in is honored per edition across reloads",
+    "Both game performances are selectable in Internet Explorer and each has its own offline GIF download"
+  ],
+  "metrics": {
+    "normalizedFishDisplacements": [
+      0.09,
+      0.077,
+      0.04,
+      0.081
+    ],
+    "audibleCard": {
+      "width": 338,
+      "log": 349,
+      "wrapper": "contents",
+      "bg": "rgba(0, 0, 0, 0)",
+      "wrapperBg": "rgba(0, 0, 0, 0)",
+      "caption": "rgba(0, 0, 0, 0)"
+    },
+    "inlineCategories": 34
+  },
+  "externalRequests": [],
+  "jsErrors": []
+}

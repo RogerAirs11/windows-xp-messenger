@@ -1,0 +1,11 @@
+"""Real-time test; allow about one minute for both songs to cross their loop points."""
+import asyncio,json
+from pathlib import Path as P
+from playwright.async_api import async_playwright
+async def main():
+ async with async_playwright() as pw:
+  b=await pw.chromium.launch(args=['--no-sandbox','--disable-background-timer-throttling','--disable-renderer-backgrounding','--disable-backgrounding-occluded-windows','--autoplay-policy=no-user-gesture-required']);
+  async def check(idx):
+   ctx=await b.new_context(offline=True,viewport={'width':1140,'height':790});p=await ctx.new_page();errors=[];p.on('pageerror',lambda e:errors.append(str(e)));await p.goto((P(__file__).resolve().parents[2]/'versions'/'researched.html').as_uri());await p.locator('#quickie').click();await p.locator('#songselect').select_option(str(idx));await p.locator('[data-routine-button="2"]').click();report=await p.evaluate('''async idx=>{const frame=document.querySelector('#dance-art');const L=idx?{lo:8,hi:49.46725623582766,dt:(49.46725623582766-8)/96,off:.001}:{lo:15,hi:53.4,dt:.4,off:-.004};let prior=-1,pre=0,prevPose,wrapped=null,err=[],levels=0,n=0,begin=performance.now(),wrapTime=0;return new Promise((resolve,reject)=>{function sample(){let t=Music.state.position,pos=+frame.dataset.pose;const goal=(((t-L.off)/L.dt)%4+4)%4,d=Math.abs(pos-goal);if(Music.state.playing&&n>10){err.push(Math.min(d,4-d));levels=Math.max(levels,...Music.levels());if(t<prior-1&&!wrapped){wrapped={from:prior,to:t,oldPose:prevPose,newPose:pos};wrapTime=performance.now()}}prior=t;prevPose=pos;n++;if(wrapped&&performance.now()-wrapTime>650){err.sort((a,b)=>a-b);resolve({idx,n,wrap:wrapped,p95PhaseErrorBeats:err[Math.floor(.95*err.length)],levels,final:t});return}if(performance.now()-begin>61500){reject(new Error('No audible loop: '+[t,document.hidden,frame.dataset.pose]));return}requestAnimationFrame(sample)}sample()})}''',idx);assert report['p95PhaseErrorBeats']<.16 and report['levels']>.1 and not errors,(report,errors);print('REAL AUDIO LOOP VERIFIED',report,flush=True);await ctx.close();return report
+  out=await asyncio.gather(check(0),check(1));(P(__file__).resolve().parents[1]/'references'/'verified-audio-loops.json').write_text(json.dumps(out,indent=2));await b.close()
+asyncio.run(main())

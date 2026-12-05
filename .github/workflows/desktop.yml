@@ -1,0 +1,68 @@
+name: Windows XP desktop
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish the tested desktop to GitHub Pages
+        type: boolean
+        required: false
+        default: false
+permissions:
+  contents: read
+jobs:
+  desktop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install build and browser-test dependencies
+        run: |
+          python -m pip install -r tools/requirements-ci.txt
+          python -m playwright install --with-deps chromium
+      - name: Build the offline desktop from checked-in source and assets
+        run: python replica/build.py
+      - name: Check the project payload including the finished desktop
+        run: python tools/workspace_budget.py --project-only
+      - name: Exercise boot, all 147 sender-strip Audibles and both GIF downloads under a Pages-style path
+        run: python tools/check_desktop.py --all-posters --proof "$RUNNER_TEMP/desktop-proof"
+      - name: Retain a test receipt
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: desktop-browser-checks
+          path: ${{ runner.temp }}/desktop-proof
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Stage only the tested self-contained file
+        if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.publish))
+        run: |
+          mkdir -p "$RUNNER_TEMP/pages"
+          cp index.html "$RUNNER_TEMP/pages/index.html"
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.publish))
+        with:
+          path: ${{ runner.temp }}/pages
+  publish:
+    if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.publish))
+    needs: desktop
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: xp-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy the tested build
+        id: deployment
+        uses: actions/deploy-pages@v4

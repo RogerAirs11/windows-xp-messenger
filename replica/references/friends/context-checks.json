@@ -1,0 +1,25 @@
+{
+  "backend": "Local Wrangler / workerd",
+  "checks": [
+    "390px sign-in and invitation gate fit; hosted music decoded and reached the audio analyser; hosted Buzz started with nonzero PCM samples",
+    "Cross-site embedded invitation offers a top-level link retaining exactly the one-use invitation in the fragment",
+    "With cross-site cookies blocked, sign-up preserves the new recovery key and recovery succeeds in a real top-level browser tab"
+  ],
+  "servedHTML": "11cb20234f6a8af2d2d1b2ff16c2320059b91f29f5300cdacc4298cc9163ba1e",
+  "hostedAudio": {
+    "audibleJukeboxLevel": 0.7686274509803922,
+    "sources": [
+      {
+        "seconds": 49.46725623582766,
+        "peak": 0.7282142043113708
+      },
+      {
+        "seconds": 0.6095238095238096,
+        "peak": 0.19045668840408325
+      }
+    ]
+  },
+  "clientSha256": "54439a0dbe5c7e5f83598db3d706231c3d8ad8230f6996a8666e080fceb66f68",
+  "workerSha256": "b63c1945fae04788dc4fc034e04916e23b863173a3178ee464cd812fd3fb151b",
+  "pageErrors": []
+}

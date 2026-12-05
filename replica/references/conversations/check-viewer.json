@@ -1,0 +1,24 @@
+{
+  "build": "b84dd85859bc8a55071b34d840d3fcf48139029382a6b1feccfb517b9379fff9",
+  "report": {
+    "origin": "null",
+    "localStorage": "blocked",
+    "srcdoc": true,
+    "activeRenderer": "real VP9/Opus video via transferable movie bytes",
+    "actualPlayback": {
+      "elapsed": 1.77,
+      "peakSampledRMS": 0.12856,
+      "visibleFrames": 19,
+      "videoTracks": 1,
+      "audioTracks": 1
+    },
+    "editionSwitchStopsMovie": true,
+    "checked": [
+      "literal sandbox=allow-scripts; real pointer clicks to preview, send and replay",
+      "no storage, internet, plugins or Flash player",
+      "fresh playback after switching Memory \u2192 Replica"
+    ]
+  },
+  "externalRequests": [],
+  "jsErrors": []
+}

@@ -1,0 +1,94 @@
+{
+  "combinedSHA256": "b84dd85859bc8a55071b34d840d3fcf48139029382a6b1feccfb517b9379fff9",
+  "libraryBottomInset8": 1,
+  "allResults": {
+    "entries": 147,
+    "uniquePosters": 146,
+    "maxBottomBlankRows": 1,
+    "minimumInkFractionUnderBadge": 0.702,
+    "byBlankRowCount": {
+      "0": 146,
+      "1": 1
+    }
+  },
+  "libraryBottomInset11": 1,
+  "stripScreens": [
+    [
+      8,
+      464,
+      {
+        "id": "base.cn.emotion.1ganbade",
+        "bottomBlankRows": 0,
+        "inkUnderCue": 1.0,
+        "artWidth": 72.62,
+        "artHeight": 47
+      }
+    ],
+    [
+      8,
+      327,
+      {
+        "id": "base.cn.emotion.1ganbade",
+        "bottomBlankRows": 0,
+        "inkUnderCue": 0.921,
+        "artWidth": 41.72,
+        "artHeight": 27
+      }
+    ],
+    [
+      8,
+      303,
+      {
+        "id": "base.cn.emotion.1ganbade",
+        "bottomBlankRows": 0,
+        "inkUnderCue": 0.921,
+        "artWidth": 41.72,
+        "artHeight": 27
+      }
+    ],
+    [
+      11,
+      464,
+      {
+        "id": "base.cn.emotion.1ganbade",
+        "bottomBlankRows": 0,
+        "inkUnderCue": 1.0,
+        "artWidth": 72.62,
+        "artHeight": 47
+      }
+    ],
+    [
+      11,
+      327,
+      {
+        "id": "base.cn.emotion.1ganbade",
+        "bottomBlankRows": 0,
+        "inkUnderCue": 0.925,
+        "artWidth": 41.72,
+        "artHeight": 27
+      }
+    ],
+    [
+      11,
+      303,
+      {
+        "id": "base.cn.emotion.1ganbade",
+        "bottomBlankRows": 0,
+        "inkUnderCue": 0.921,
+        "artWidth": 41.72,
+        "artHeight": 27
+      }
+    ]
+  ],
+  "touch": {
+    "viewport": [
+      390,
+      736
+    ],
+    "previewStopsWithoutSend": true,
+    "pictureTapSendsOnce": true,
+    "libraryTapOnlySelects": true
+  },
+  "jsErrors": [],
+  "networkRequests": []
+}

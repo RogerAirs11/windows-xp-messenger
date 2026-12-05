@@ -1,0 +1,78 @@
+{
+  "luna-normal": 0.9997,
+  "luna-hot": 0.9995,
+  "luna-down": 0.9997,
+  "luna-restore": 0.9994,
+  "pab_add1": [
+    {
+      "x": 7,
+      "y": 77,
+      "correlation": 0.9887
+    },
+    {
+      "x": 7,
+      "y": 77,
+      "correlation": 1.0
+    }
+  ],
+  "pab_mlist1_on": [
+    {
+      "x": 53,
+      "y": 77,
+      "correlation": 0.978
+    },
+    {
+      "x": 53,
+      "y": 77,
+      "correlation": 1.0
+    }
+  ],
+  "pab_abook_off": [
+    {
+      "x": 87,
+      "y": 77,
+      "correlation": 0.991
+    },
+    {
+      "x": 87,
+      "y": 77,
+      "correlation": 1.0
+    }
+  ],
+  "min": [
+    {
+      "x": 162,
+      "y": 5,
+      "correlation": 0.9422
+    },
+    {
+      "x": 162,
+      "y": 5,
+      "correlation": 0.9775
+    }
+  ],
+  "max": [
+    {
+      "x": 182,
+      "y": 5,
+      "correlation": 0.9567
+    },
+    {
+      "x": 182,
+      "y": 5,
+      "correlation": 0.9828
+    }
+  ],
+  "close": [
+    {
+      "x": 203,
+      "y": 5,
+      "correlation": 0.9457
+    },
+    {
+      "x": 203,
+      "y": 5,
+      "correlation": 0.9837
+    }
+  ]
+}

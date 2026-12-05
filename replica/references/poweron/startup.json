@@ -1,0 +1,18 @@
+{
+  "visited": [
+    "splash",
+    "post",
+    "dmi",
+    "loader",
+    "welcome",
+    "desktop"
+  ],
+  "pixelMotionSamples": 5,
+  "originalWavOptIn": true,
+  "replayRestartShutdown": true,
+  "standaloneSHA256": "95559dcf6f59b70408760501f7a4fc0e841c0b648362ee5063b34cff2b02bc53",
+  "combinedSHA256": "b06b0652f1839963c78e54e515a4d88ba62d37d7e2131451b5498550fa16acab",
+  "frozenSHA256": "ea180f352de6fcb6ca0262fc70e9294778e4c3cec640997727c535762056a7c2",
+  "network": [],
+  "errors": []
+}

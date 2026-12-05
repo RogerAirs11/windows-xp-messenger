@@ -1,0 +1,21 @@
+{
+  "standalone": "95559dcf6f59b70408760501f7a4fc0e841c0b648362ee5063b34cff2b02bc53",
+  "checks": [
+    "One impulse raises a bubble plume and flexes the plants while all four fish steer; six taps are bounded, and the clip settles back into ordinary swimming",
+    "Resize, minimize, resume and reduced motion do not cause a jump or a background school still swimming",
+    "Garfield changes from stand to rummage to eat; the mouse lifts the jar lid and returns even when minimized, with working local sound control",
+    "The Crystal Ball answers inside its orb without forging a buddy message, remembers the answer per chat, handles minimize and cancels on scene change",
+    "Scene and Audible library search, filters, favorites, recent results, empty recovery and owner cleanup work; in-thumbnail mouse and keyboard preview never sends, while explicit Send delivers once"
+  ],
+  "metrics": {
+    "tank": {
+      "before": 22,
+      "afterOne": 89,
+      "maximumBubbleCount": 105,
+      "peakPlantDeflection": 0.286,
+      "afterSettling": 42
+    }
+  },
+  "jsErrors": [],
+  "externalRequests": []
+}

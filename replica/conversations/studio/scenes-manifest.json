@@ -1,0 +1,452 @@
+{
+  "archive": "https://archive.org/download/yahoomessengercache2004/cache/imv.zip",
+  "archiveSha256": "6b3d3326ffb2adf8789730038a7d253df95f73abdab7610b85ee5a4fab76b874",
+  "themes": [
+    "fishtank",
+    "leaves",
+    "snowflake",
+    "hellokitty",
+    "peanuts"
+  ],
+  "scope": "Original cache artwork and two sounds; host timing, positions, picker and network behavior reconstructed. Encoded control scripts not run.",
+  "files": {
+    "fishtank-backgr3.gif": {
+      "source": "fishtank/backgr3.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "86c7c121bec3828ba7831a4b435dbca234513e7533d62554cf930b1bdb788cfd",
+      "bytes": 27769
+    },
+    "fishtank-bubbles1.gif": {
+      "source": "fishtank/bubbles1.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "166cb78ddeee8f5b6275c108b6fa393e7d583ed114e6e5fb79aaa9eaaf8656c8",
+      "bytes": 192
+    },
+    "fishtank-bubbles2.gif": {
+      "source": "fishtank/bubbles2.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "f3496dbbaf4e490a875cae0ed7d0722ce3dc7a937a8aaf6b51e5832968412484",
+      "bytes": 211
+    },
+    "fishtank-bubbles3.gif": {
+      "source": "fishtank/bubbles3.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "526dd99878e798eccbae2e425e839144b2e7daaf4a0f099d668dde9f60d1b630",
+      "bytes": 89
+    },
+    "fishtank-fish1.gif": {
+      "source": "fishtank/fish1.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "3e8bdb38b927002b036f99de49107b958e7951b508f50c59c1a95bc06091deb5",
+      "bytes": 650
+    },
+    "fishtank-fish2.gif": {
+      "source": "fishtank/fish2.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "1260a8acd5aecd041bd8947bb0d2187f2a3629affe98e759ffdfec5c413b1ff8",
+      "bytes": 2545
+    },
+    "fishtank-fish3.gif": {
+      "source": "fishtank/fish3.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "2e695cf9f1a54db23473c8f89723172c82e13519c833ec8aa081951c7ce4c90b",
+      "bytes": 1405
+    },
+    "fishtank-fish4.gif": {
+      "source": "fishtank/fish4.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "7af929bb4eb1895af10f6f080b2cb79c90f453cfd28778544fb382a918374809",
+      "bytes": 1364
+    },
+    "fishtank-plant1.gif": {
+      "source": "fishtank/plant1.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "14438857db7d53c0b31b52f2ba8c6aa53cfa6c655fed4f6270810003e3cecd8f",
+      "bytes": 10010
+    },
+    "fishtank-plant2a.gif": {
+      "source": "fishtank/plant2a.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "e6cf9d96670da93cbdb97c9c46548a7fe705c062634c442939bd6859baa53665",
+      "bytes": 10532
+    },
+    "fishtank-plant3.gif": {
+      "source": "fishtank/plant3.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "5a5d243d2a90f94cd3c29cee397f9136c5e3848e26b7d0730ed214a76a187db0",
+      "bytes": 5198
+    },
+    "fishtank-preview.gif": {
+      "source": "fishtank/preview.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "a023c4396972fa5c6da454467a5c0b60572462fe85f6aea9d517dc37997f8b09",
+      "bytes": 13910
+    },
+    "fishtank-rock2.gif": {
+      "source": "fishtank/rock2.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "c10b9d70d25228a9e9522d1e612b3c02eb5fcce02300f7617f18057bba9ee83f",
+      "bytes": 2717
+    },
+    "fishtank-top3.gif": {
+      "source": "fishtank/top3.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "c6a391f0ec71b93a3e507c40c8e95ace11100652660df07a155b013b53b81e51",
+      "bytes": 3186
+    },
+    "leaves-0.gif": {
+      "source": "leaves/0.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "7255f8a52119ade4e62cbf8352b858f9fc9d3d72f5cdbbdeb57723e7d0104192",
+      "bytes": 505
+    },
+    "leaves-1.gif": {
+      "source": "leaves/1.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "676e4a1a9487b5b1a68256d2ce6552a954a187ea51a24aef1bea77b9be4d189e",
+      "bytes": 451
+    },
+    "leaves-2.gif": {
+      "source": "leaves/2.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "d81f544f3c30530a8b3331e3eba56c9571364fa4fe96c58c3589583f8f3a8eb3",
+      "bytes": 611
+    },
+    "leaves-3.gif": {
+      "source": "leaves/3.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "eeb9fe06664194a8dfa93b7766b562dca3e610d8fc72527ab874f71fb213eec8",
+      "bytes": 365
+    },
+    "leaves-4.gif": {
+      "source": "leaves/4.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "e414bba73dbf548d49ff10bd2569932c9b4a9b675758de8ea4d610c2bf52f99d",
+      "bytes": 547
+    },
+    "leaves-5.gif": {
+      "source": "leaves/5.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "543149084085d840a735902f230e123b2d20c7b5b5e36793d55d63d01007d66f",
+      "bytes": 360
+    },
+    "leaves-preview.gif": {
+      "source": "leaves/preview.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "e58f7270884d0215c6eea67eeeb077f72d49595421f416956bdef677a3f4a005",
+      "bytes": 9971
+    },
+    "leaves-tree.gif": {
+      "source": "leaves/tree.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "6f5cc2097fb49e214ecf61322e531ef06863bca06ad922673a28fa4027f0244e",
+      "bytes": 11986
+    },
+    "leaves-wind.ogg": {
+      "source": "leaves/wind.wav",
+      "method": "original PCM to Vorbis q8",
+      "sha256": "aa51414c38401ec7f0874f15d082f2f6d54aa2905817b0788009b27684c7ab79",
+      "bytes": 23012
+    },
+    "snowflake-clouds1.gif": {
+      "source": "snowflake/clouds1.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "10b8b8bce220f49884dea2204079d5d3efe6a7d92a684bdb3bf285ab19c018ae",
+      "bytes": 3298
+    },
+    "snowflake-preview.gif": {
+      "source": "snowflake/preview.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "9d69d256576e1fa716083cf9341a7ca962ca53b3a1b7a81bb8c70474044affe2",
+      "bytes": 10598
+    },
+    "snowflake-sflake1.gif": {
+      "source": "snowflake/sflake1.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "52534ab6b7753c9e8fb1e84ac596a410de1e79aa6e5d8f9511f9cffffba23bfd",
+      "bytes": 1326
+    },
+    "snowflake-sflake2.gif": {
+      "source": "snowflake/sflake2.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "f30fd26539aa067023867e79734ab3b0728e1f2c51cbbbc69422c8877b15d929",
+      "bytes": 504
+    },
+    "snowflake-sflake3.gif": {
+      "source": "snowflake/sflake3.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "52d42d451d73e9f5c4cbf08634035c3d03cb856541fb13dcac8caf80992e1a9a",
+      "bytes": 356
+    },
+    "snowflake-sflake4.gif": {
+      "source": "snowflake/sflake4.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "581baccc32dafabd647baa07eadbb46e7d3aaf338721c1f9b643daedcf21b567",
+      "bytes": 592
+    },
+    "snowflake-snow2.gif": {
+      "source": "snowflake/snow2.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "80330dbec5b8724a617b50a69c601293dcf865ea6acbe4f523df5c31523c9106",
+      "bytes": 497
+    },
+    "snowflake-snowman.gif": {
+      "source": "snowflake/snowman.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "a7430e09d962f2963f305084ebcf97712b64cd2a85cff2cd398f78ae53dd81c8",
+      "bytes": 5674
+    },
+    "snowflake-splat1.gif": {
+      "source": "snowflake/splat1.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "9eab89d92ac87c3e10e675191aee600536be7d00bf837afb2774274ef1fa6d7d",
+      "bytes": 4093
+    },
+    "snowflake-splat.ogg": {
+      "source": "snowflake/splat.wav",
+      "method": "original PCM to Vorbis q8",
+      "sha256": "11f0caf26a3e0c022730f784bc3b98a93044603420b216cbe067c8222ece4f48",
+      "bytes": 4724
+    },
+    "hellokitty-1.gif": {
+      "source": "hellokitty/1.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "a7ea2fd373b93acb8bff9e6e47cf204626b840c14469f51d9cd45791b65fe130",
+      "bytes": 625
+    },
+    "hellokitty-10.gif": {
+      "source": "hellokitty/10.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "7c405a6d89e08c150d31aba42b1be8d132aaf269b92a998a42980ecab2038cdd",
+      "bytes": 939
+    },
+    "hellokitty-12.gif": {
+      "source": "hellokitty/12.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "7169631f524529a5b41738f2a04342770e2978795f81ffbc8c7fa85b10e73e48",
+      "bytes": 775
+    },
+    "hellokitty-14.gif": {
+      "source": "hellokitty/14.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "509d89f2e150f5b65907777d71e67f62f24d33aa1cb33e62514c432ec0686df1",
+      "bytes": 873
+    },
+    "hellokitty-16.gif": {
+      "source": "hellokitty/16.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "7c502815e1efa732dbe4cd6a93dcab831ad6785d9e577c55a668f84657a063ee",
+      "bytes": 854
+    },
+    "hellokitty-17.gif": {
+      "source": "hellokitty/17.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "1d69793841ace9a4275d990c376f968cc0617126ddfd4210f6a2ed51e59f4a06",
+      "bytes": 1645
+    },
+    "hellokitty-18.gif": {
+      "source": "hellokitty/18.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "b30788f9130ef7dc2fea33e0dd376d36169a285913f3767ccf4c78ba2aa100b3",
+      "bytes": 1115
+    },
+    "hellokitty-2.gif": {
+      "source": "hellokitty/2.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "37328403e24562ed905fcb01292b992ca32101077c409645462f031a8dea36b9",
+      "bytes": 1335
+    },
+    "hellokitty-21.gif": {
+      "source": "hellokitty/21.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "c63bc1a3f2ead57f54ed8479a539579d22c7341a0a32d12816ec1c89e21cbe47",
+      "bytes": 811
+    },
+    "hellokitty-23.gif": {
+      "source": "hellokitty/23.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "23c2c5ed1d816e71f8875c43b425031359ab5109e4ca622a6ae35d517e3869af",
+      "bytes": 1016
+    },
+    "hellokitty-24.gif": {
+      "source": "hellokitty/24.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "91a4cb12e2fc652b88f47f936ad64f636d20feff96c51b6880275c6470318b74",
+      "bytes": 1137
+    },
+    "hellokitty-26.gif": {
+      "source": "hellokitty/26.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "3dd57d3d000f1a7def5087e4edaea36a16fe18be87899c156360e920ee7345b1",
+      "bytes": 745
+    },
+    "hellokitty-29.gif": {
+      "source": "hellokitty/29.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "e500b51c55d68222b111462582c0cfd5f41041d23eefb25f22019a25843944c4",
+      "bytes": 850
+    },
+    "hellokitty-3.gif": {
+      "source": "hellokitty/3.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "87ca4eefab1fc11a4bcf9bb127b881fe051eed4841aad56d8d6f11721650f65b",
+      "bytes": 620
+    },
+    "hellokitty-35.gif": {
+      "source": "hellokitty/35.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "a4503f52bb9a3eb4e43408cf80dd7467dbd863f57c53faba848360e8a1885d5a",
+      "bytes": 868
+    },
+    "hellokitty-4.gif": {
+      "source": "hellokitty/4.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "d5bbb6526555b093945abe4034a6f9b0d3705b338436e393a86568aa20366c8e",
+      "bytes": 758
+    },
+    "hellokitty-6.gif": {
+      "source": "hellokitty/6.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "3011f7947c706aace7451d4bc30f6d95a831df6d7029a31c516b8141f5ff4665",
+      "bytes": 872
+    },
+    "hellokitty-7.gif": {
+      "source": "hellokitty/7.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "c2cdcd7b4ed3bf77ad75e966f4cf19c4c664c7523613ebf0b3ea24456347d1f8",
+      "bytes": 1309
+    },
+    "hellokitty-8.gif": {
+      "source": "hellokitty/8.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "dde87795e56ec86c73a23f3e459699a35eedaf3b37a14809da4bef02b8feda6b",
+      "bytes": 967
+    },
+    "hellokitty-bg2.gif": {
+      "source": "hellokitty/bg2.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "245045ddc4a8d30d403e71f8155c7844bafcd187209ae60cbe20330c8db5a131",
+      "bytes": 1783
+    },
+    "peanuts-bg.gif": {
+      "source": "peanuts/bg.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "92f110b167350c56d151ebfe6772fc1dbc2c636c66589d52023205e4a668a41e",
+      "bytes": 1177
+    },
+    "peanuts-copyright.gif": {
+      "source": "peanuts/copyright.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "eea09142295711521907bb1d0ddd6be420ef54ccbfa8d95f35f9e26bdec555c0",
+      "bytes": 1355
+    },
+    "peanuts-grass.gif": {
+      "source": "peanuts/grass.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "5a12d731f72e65b738b2d08f04957964a8c8407502969456347fa668f3fb7309",
+      "bytes": 1598
+    },
+    "peanuts-logo.gif": {
+      "source": "peanuts/logo.gif",
+      "method": "byte-for-byte cache GIF",
+      "sha256": "de379baba59749371cd9f55d691bcda7209356b7a634cabaf60754c8fe29a2c1",
+      "bytes": 1724
+    },
+    "peanuts-mail.webp": {
+      "source": "peanuts/peanuts.swf",
+      "method": "FFDec frames, frames 1\u201337, original 12 fps; alpha WebP",
+      "sha256": "18751f224b68d01e86161938221ec8d4193dc3ebf17c27072e2e16ec004c5e47",
+      "bytes": 96712
+    },
+    "peanuts-mail-still.png": {
+      "source": "peanuts/peanuts.swf",
+      "method": "poster from the same timeline",
+      "sha256": "91c9831057d5962f42660ef8f92aae2e99ccde039224119ae48bbba8d53b52e0",
+      "bytes": 22236
+    },
+    "hellokitty-fishing.webp": {
+      "source": "hellokitty/choco.swf",
+      "method": "FFDec frames, frames 1\u2013251, original 12 fps; alpha WebP",
+      "sha256": "8cafbcb8187b69cf1710e4bb48477ccdec6e839faabd4f384d6b552433247bd2",
+      "bytes": 23624
+    },
+    "hellokitty-fishing-still.png": {
+      "source": "hellokitty/choco.swf",
+      "method": "poster from the same timeline",
+      "sha256": "e7e91eae69f94851c6a16020165f0742354c046d77558341e9554febc5ab26d0",
+      "bytes": 9696
+    },
+    "hellokitty-catch.webp": {
+      "source": "hellokitty/chocobuzz.swf",
+      "method": "FFDec frames, frames 1\u201364, original 12 fps; alpha WebP",
+      "sha256": "6c9df89d6a8d57fc7fd7c208397a83b49f9014e5f7836d1ffe75c6595c70f84b",
+      "bytes": 117106
+    },
+    "hellokitty-catch-still.png": {
+      "source": "hellokitty/chocobuzz.swf",
+      "method": "poster from the same timeline",
+      "sha256": "eb4ee4db8ec0c9d72d34e873c20a0a928fadb11b9388004dbe71a986d9ea87f6",
+      "bytes": 11586
+    },
+    "hellokitty-ducks.webp": {
+      "source": "hellokitty/ducks.swf",
+      "method": "FFDec sprites/DefineSprite_10, frames 1\u201361, original 12 fps; alpha WebP",
+      "sha256": "233f575e724820804541491183197d3ec4c83ec02cf2ebfa06c05530b1085d77",
+      "bytes": 133208
+    },
+    "hellokitty-ducks-still.png": {
+      "source": "hellokitty/ducks.swf",
+      "method": "poster from the same timeline",
+      "sha256": "9f4e445af5d6a34a16384ceff07108b089f64cbe948eeef8ec31071294b2c461",
+      "bytes": 100
+    },
+    "hellokitty-water.webp": {
+      "source": "hellokitty/water.swf",
+      "method": "FFDec sprites/DefineSprite_7, frames 1\u2013121, original 12 fps; alpha WebP",
+      "sha256": "143d24bd7b77df052d9f409b616c0c6e6935d8821917215f0ad36c2fba7e47d7",
+      "bytes": 8858
+    },
+    "hellokitty-water-still.png": {
+      "source": "hellokitty/water.swf",
+      "method": "poster from the same timeline",
+      "sha256": "d34ba0cdbdd9164f63ca86200947b9a37f69ca59756ec6203d270fde41d9f161",
+      "bytes": 2775
+    },
+    "peanuts-preview.webp": {
+      "source": "peanuts",
+      "method": "thumbnail composed from the original stills",
+      "sha256": "9e8f8ec25f706500edf19c9c799d768225179bf5a5fdc4e780e4a57f8fd76d74",
+      "bytes": 3290
+    },
+    "hellokitty-preview.webp": {
+      "source": "hellokitty",
+      "method": "thumbnail composed from the original stills",
+      "sha256": "cb1ab7c996e6f8721d4b42686d57eb83b1f06ed415084b2d86a41d49bde4b1ee",
+      "bytes": 2386
+    },
+    "snowflake-snowman-still.png": {
+      "source": "snowflake/snowman.gif",
+      "method": "idle pose: frame 10",
+      "sha256": "25fd1d797497713141608cb409f2af32bf59e155bc471a8fa57dd9333e341c0c",
+      "bytes": 5402
+    },
+    "fishtank-gallery.png": {
+      "source": "fishtank/preview.gif",
+      "method": "scene-area crop of original 175 \u00d7 150 preview, (3,29)\u2013(166,116)",
+      "sha256": "b30abbd7ff9369fbb7dfc8aa4c80bef5efcb3b712e2f2c65205d34665c442089",
+      "bytes": 15421
+    },
+    "snowflake-gallery.png": {
+      "source": "snowflake/preview.gif",
+      "method": "scene-area crop of original 175 \u00d7 150 preview, (3,29)\u2013(166,116)",
+      "sha256": "a00c1b7f5e14e423a251a60049d4d5cb91ec0a2a83a9cbff0496c33275a73b08",
+      "bytes": 8572
+    },
+    "leaves-gallery.png": {
+      "source": "leaves/preview.gif",
+      "method": "scene-area crop of original 175 \u00d7 150 preview, (3,29)\u2013(166,116)",
+      "sha256": "c821af357d80da2f889bad505b868774f20ee1adba27bc599e425f98930e14e5",
+      "bytes": 6531
+    }
+  }
+}

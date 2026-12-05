@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Pirate",
+    "url": "https://raw.githubusercontent.com/chinhodado/ym_emo_fb/beb432ed4aea5c3e46054943cf46012a541e0ea1/images/pirate.gif",
+    "sha256": "f2b357e9e27fa886ec942bae8619cc7fc4e7405164055af9c88b7a9b04d695eb",
+    "frames": 1
+  },
+  {
+    "title": "Transformer",
+    "url": "https://raw.githubusercontent.com/chinhodado/ym_emo_fb/beb432ed4aea5c3e46054943cf46012a541e0ea1/images/transformer.gif",
+    "sha256": "ac72f6de2f9cc622ca86412da24919be33d6bb0130407af05fd04c813bd5c29d",
+    "frames": 9
+  }
+]

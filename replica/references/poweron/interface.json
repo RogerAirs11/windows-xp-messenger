@@ -1,0 +1,325 @@
+{
+  "moving": {
+    "tiles": 117,
+    "widest": 95,
+    "tallest": 22,
+    "maxTotalPadding": 4
+  },
+  "still": {
+    "tiles": 117,
+    "widest": 95,
+    "tallest": 22,
+    "maxTotalPadding": 4
+  },
+  "start": {
+    "font": [
+      {
+        "familyName": "Franklin Gothic Medium",
+        "postScriptName": "FranklinGothic-MediumItalic",
+        "isCustomFont": true,
+        "glyphCount": 5
+      }
+    ],
+    "letterInk": [
+      36,
+      10,
+      74,
+      22
+    ],
+    "flagInk": [
+      10,
+      6,
+      30,
+      25
+    ],
+    "button": [
+      99,
+      30
+    ]
+  },
+  "sendAs": [
+    [
+      5,
+      "standard",
+      424,
+      {
+        "x": 190,
+        "y": 95.5,
+        "dy": 0,
+        "gap": 8,
+        "toSpace": 43,
+        "above": 227.5,
+        "composerLeft": 186
+      }
+    ],
+    [
+      5,
+      "standard",
+      315,
+      {
+        "x": 159,
+        "y": 95.5,
+        "dy": 0,
+        "gap": 8,
+        "toSpace": 22,
+        "above": 227.5,
+        "composerLeft": 155
+      }
+    ],
+    [
+      8,
+      "period",
+      464,
+      {
+        "x": 8,
+        "y": 309,
+        "dy": 0,
+        "gap": 6,
+        "toSpace": null,
+        "above": 1,
+        "composerLeft": 2
+      }
+    ],
+    [
+      8,
+      "period",
+      315,
+      {
+        "x": 8,
+        "y": 332,
+        "dy": 0,
+        "gap": 6,
+        "toSpace": null,
+        "above": 1,
+        "composerLeft": 2
+      }
+    ],
+    [
+      8,
+      "compact",
+      464,
+      {
+        "x": 8,
+        "y": 333,
+        "dy": 0,
+        "gap": 6,
+        "toSpace": null,
+        "above": 1,
+        "composerLeft": 2
+      }
+    ],
+    [
+      8,
+      "compact",
+      315,
+      {
+        "x": 8,
+        "y": 333,
+        "dy": 0,
+        "gap": 6,
+        "toSpace": null,
+        "above": 1,
+        "composerLeft": 2
+      }
+    ],
+    [
+      8,
+      "names",
+      464,
+      {
+        "x": 8,
+        "y": 333,
+        "dy": 0,
+        "gap": 6,
+        "toSpace": null,
+        "above": 1,
+        "composerLeft": 2
+      }
+    ],
+    [
+      8,
+      "names",
+      315,
+      {
+        "x": 8,
+        "y": 333,
+        "dy": 0,
+        "gap": 6,
+        "toSpace": null,
+        "above": 1,
+        "composerLeft": 2
+      }
+    ]
+  ],
+  "contrastHoverAndOpen": {
+    "ym5": [
+      5.25,
+      5.25
+    ],
+    "ym5-im-peachy_keen": [
+      5.25,
+      5.25
+    ],
+    "ym": [
+      12.27,
+      8.88
+    ],
+    "chat-peachy_keen": [
+      12.27,
+      8.88
+    ],
+    "Maverick/main": [
+      10.42,
+      6.94
+    ],
+    "Maverick/chat": [
+      10.42,
+      6.94
+    ],
+    "main/purple": [
+      10.76,
+      10.76
+    ],
+    "chat/purple": [
+      10.76,
+      10.76
+    ],
+    "main/clouds": [
+      13.6,
+      13.6
+    ],
+    "chat/clouds": [
+      13.6,
+      13.6
+    ],
+    "main/ice": [
+      11.76,
+      11.76
+    ],
+    "chat/ice": [
+      11.76,
+      11.76
+    ],
+    "main/rose": [
+      13.71,
+      13.71
+    ],
+    "chat/rose": [
+      13.71,
+      13.71
+    ],
+    "main/back-to-school": [
+      14.22,
+      14.22
+    ],
+    "chat/back-to-school": [
+      14.22,
+      14.22
+    ],
+    "main/glossy-berry": [
+      15.2,
+      15.2
+    ],
+    "chat/glossy-berry": [
+      15.2,
+      15.2
+    ],
+    "main/glossy-blue": [
+      16.72,
+      16.72
+    ],
+    "chat/glossy-blue": [
+      16.72,
+      16.72
+    ],
+    "main/graffiti": [
+      13.28,
+      13.28
+    ],
+    "chat/graffiti": [
+      13.28,
+      13.28
+    ],
+    "main/green-fantasia": [
+      11.76,
+      11.76
+    ],
+    "chat/green-fantasia": [
+      11.76,
+      11.76
+    ],
+    "main/mystic-black": [
+      11.81,
+      11.81
+    ],
+    "chat/mystic-black": [
+      11.81,
+      11.81
+    ],
+    "main/racer": [
+      12.17,
+      12.17
+    ],
+    "chat/racer": [
+      12.17,
+      12.17
+    ],
+    "main/ruby-red": [
+      12.03,
+      12.03
+    ],
+    "chat/ruby-red": [
+      12.03,
+      12.03
+    ],
+    "main/silver": [
+      9.73,
+      9.73
+    ],
+    "chat/silver": [
+      9.73,
+      9.73
+    ],
+    "main/sky-blue": [
+      11.89,
+      11.89
+    ],
+    "chat/sky-blue": [
+      11.89,
+      11.89
+    ],
+    "main/stripes": [
+      12.17,
+      12.17
+    ],
+    "chat/stripes": [
+      12.17,
+      12.17
+    ],
+    "main/twinkle-pink": [
+      11.39,
+      11.39
+    ],
+    "chat/twinkle-pink": [
+      11.39,
+      11.39
+    ],
+    "main/violet-flame": [
+      11.97,
+      11.97
+    ],
+    "chat/violet-flame": [
+      11.97,
+      11.97
+    ],
+    "main/wood": [
+      12.28,
+      12.28
+    ],
+    "chat/wood": [
+      12.28,
+      12.28
+    ]
+  },
+  "standaloneSHA256": "95559dcf6f59b70408760501f7a4fc0e841c0b648362ee5063b34cff2b02bc53"
+}

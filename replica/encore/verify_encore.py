@@ -1,0 +1,49 @@
+"""Real pointer, sign-in, audio and animation checks of the self-contained desktop."""
+from pathlib import Path as P
+from playwright.sync_api import sync_playwright,expect
+from PIL import Image as I
+import os,hashlib,io,json,time
+R=P(__file__).resolve().parents[2];s=P(os.environ['YM_STANDALONE']);O=R/'replica/references/encore';O.mkdir(parents=True,exist_ok=True);notes=[];metrics={};errors=[];net=[]
+def check(m):notes.append(m);print('PASS',m,flush=True)
+def wait(p,fn):
+ for _ in range(130):
+  if fn():return
+  p.wait_for_timeout(38)
+ raise AssertionError('state did not settle')
+def snap(w,fn):w.screenshot(path=O/fn,animations='allow')
+with sync_playwright() as a:
+ b=a.chromium.launch(args=['--no-sandbox']);c=b.new_context(offline=True,viewport={'width':1334,'height':830});p=c.new_page();p.set_default_timeout(5100);p.set_default_navigation_timeout(40000);p.on('pageerror',lambda e:errors.append(str(e)));c.on('request',lambda q:net.append(q.url) if q.url.startswith(('http:','https:')) else None);p.goto(s.resolve().as_uri()+'#desktop');p.evaluate('document.fonts.ready');p.evaluate('''window.pcm=[];window.fx=[];const origStart=AudioBufferSourceNode.prototype.start;AudioBufferSourceNode.prototype.start=function(...args){if(this.buffer){let x=this.buffer.getChannelData(0),p=0;for(let i=0;i<x.length;i+=9)p=Math.max(p,Math.abs(x[i]));pcm.push([this.buffer.duration,p])}return origStart.apply(this,args)};const ef=Music.effect;Music.effect=(k)=>{fx.push(k);return ef(k)};const NativeAudio=window.Audio;window.Audio=class extends NativeAudio{constructor(src){super(src);this.addEventListener('playing',()=>fx.push(src===RFILES['x-hearts-kiss']?'archived kiss':'other audio'))}};void 0''');
+ def active(id):p.evaluate('(id)=>activate(id)',id);return p.locator('#win-'+id)
+ def sign(n):
+  id={5:'ym5-login',8:'ym',11:'ym11'}[n];r=active(id);f=r.locator('.lg-form');expect(f.locator('input[type=password]')).to_be_disabled();f.locator('[name=id]').fill('game_room');f.locator('[name=auto]').uncheck();f.locator('button[type=submit]').click();expect(r.locator('[data-phase=connecting]')).to_be_visible();f.locator('.lg-progress button').click();expect(f.locator('[name=id]')).to_be_visible();f.locator('[name=id]').fill('game_room');f.locator('[name=auto]').uncheck();f.locator('button[type=submit]').click();
+  if n!=5:expect(r.locator('[data-phase=awaking]')).to_be_visible();snap(r,'wake-'+str(n)+'.png');expect(r.locator('[data-phase=connected]')).to_be_visible();
+  else:expect(r.locator('.wintitle')).to_have_text('Connecting to Yahoo!');snap(r,'connecting-5.png');
+  roster=p.locator('#win-'+('ym' if n==8 else 'ym'+str(n)));expect(roster.locator('.r-client,.e5-tree,.e11-client').first).to_be_visible();return roster
+ def openchat(n):
+  r=active('ym' if n==8 else 'ym'+str(n));r.locator('[data-contact=peachy_keen] .contactname' if n==8 else '[data-person=peachy_keen]').first.dblclick();return p.locator('#win-'+{5:'ym5-im-peachy_keen',8:'chat-peachy_keen',11:'ym11-im'}[n]);
+ def scene(w,id):w.locator('[data-act=imv]').click();box=p.locator('.imv-gallery');expect(box.locator('[data-scene-pick]')).to_have_count(11);box.locator('[data-scene-pick='+id+']').click();expect(w.locator('.im-history')).to_have_attribute('data-scene',id)
+ for n,id in [(5,'ym5-login'),(8,'ym'),(11,'ym11')]:
+  win=active(id);snap(win,'entry-'+str(n)+'.png');
+  if n!=5:
+   im=win.locator('[data-phase=asleep]');h=set();
+   for _ in range(11):
+    h.add(hashlib.md5(im.screenshot(animations='allow')).hexdigest())
+    if len(h)>1:break
+    p.wait_for_timeout(435)
+   assert len(h)>1
+  sign(n)
+ wait(p,lambda:p.evaluate('pcm.length>=3'));assert all(p.evaluate('pcm.map(v=>v[1]>.03)'));check('All three real sign-in forms cancel and re-enter; classic Y! progress vs moving asleep/connecting/awaking/connected artwork; no real password; decoded audio actually starts')
+ w=openchat(11);w.locator('textarea').fill('draft survives switching');scene(w,'fishtank');fish=w.locator('.sc-fishtank');wait(p,lambda:fish.get_attribute('data-bubbles')is not None);before=w.locator('.sc-school').evaluate_all('es=>es.map(e=>e.getBoundingClientRect().x+e.clientWidth/2)');idle=int(fish.get_attribute('data-bubbles'));w.locator('[data-act=buzz]').click();expect(fish).to_have_attribute('data-tank-state','disturbed');p.wait_for_timeout(825);after=w.locator('.sc-school').evaluate_all('es=>es.map(e=>e.getBoundingClientRect().x+e.clientWidth/2)');dis=[round(abs(l-r)/fish.bounding_box()['width'],3) for l,r in zip(before,after)];assert sum(x>.021 for x in dis)>=2 and int(fish.get_attribute('data-bubbles'))>=idle+16,(dis,idle,fish.get_attribute('data-bubbles'));assert p.evaluate("fx.filter(x=>x==='snd-11-buzz').length")==1;w.locator('[data-act=buzz]').click();expect(fish).to_have_attribute('data-startle','2');snap(w,'tank-buzz.png');metrics['normalizedFishDisplacements']=dis;check('Buzz adds a propagating current, rooted plant motion, buoyant bubbles and independently steered fish; repeat works and plays only one release-correct Ding')
+ scene(w,'hearts');w.locator('[data-act=buzz]').click();expect(w.locator('.sc-smooch')).to_be_visible();assert w.locator('.sc-smooch').evaluate("i=>i.src===RFILES['x-hearts-lips1']&&i.naturalWidth===234");snap(w,'falling-hearts.png');wait(p,lambda:'archived kiss' in p.evaluate('fx'));
+ for k,sel in [('garfield','[data-mouse=up] .gf-mouse'),('crystal','.sc-poof'),('precious','.sc-keepsake')]:
+  scene(w,k);w.locator('[data-act=buzz]').click();expect(w.locator(sel)).to_be_visible();assert w.locator('.imv-stage img').evaluate_all('es=>es.every(e=>e.complete&&e.naturalWidth>0)')
+ check('Original lips, fridge, crystal-ball and keepsake imagery loads and reacts to Buzz while keeping the chat usable');scene(w,'doodle');d=w.locator('.dd-room');d.locator('[data-crayon="6"]').click();d.locator('[data-nib="2"]').click();board=d.locator('.dd-board');r=board.bounding_box();x=r['x'];y=r['y'];p.mouse.move(x+r['width']*.15,y+r['height']*.35);p.mouse.down();p.mouse.move(x+r['width']*.56,y+r['height']*.67,steps=14);p.mouse.move(x+r['width']*.85,y+r['height']*.25,steps=13);p.mouse.up();expect(d.locator('.dd-ink path')).to_have_count(1);assert d.locator('.dd-ink path').get_attribute('stroke')=='#305fb3';scene(w,'none');scene(w,'doodle');expect(d.locator('.dd-ink path')).to_have_count(1);d.locator('[data-dd=extras]').click();
+ with p.expect_download() as dl:d.locator('[data-dl]').click()
+ assert dl.value.suggested_filename=='Doodle-peachy_keen.png' and I.open(dl.value.path()).size==(1000,600);snap(w,'doodle.png');d.locator('[data-dd=erase]').click();d.locator('[data-yes]').click();expect(d.locator('.dd-ink path')).to_have_count(0);expect(w.locator('textarea')).to_have_value('draft survives switching');check('Offline crayons, line width, real pointer stroke, persistent page, PNG export, erase confirmation and intact chat draft');
+ scene(w,'hearts');w.locator('[data-act=audible]').click();combo=w.locator('.au-group');ids=combo.locator('option').all_text_contents();assert len(ids)>8;combo.select_option(ids[-1]);first=w.locator('.au-tile').first.get_attribute('data-au-id');combo.hover();p.mouse.wheel(0,110);wait(p,lambda:combo.input_value()==ids[0]);assert w.locator('.au-tile').first.get_attribute('data-au-id')!=first;p.wait_for_timeout(145);p.mouse.wheel(0,-110);wait(p,lambda:combo.input_value()==ids[-1]);expect(p.locator('.aud-library')).to_have_count(0);w.locator('.au-tile').first.click();expect(w.locator('[data-au-event]')).to_have_count(1);expect(w.locator('video')).to_be_visible();geometry=w.locator('.au-message').evaluate('''e=>{let s=getComputedStyle(e),p=getComputedStyle(e.parentElement);return {width:e.getBoundingClientRect().width,log:e.closest('.im-log').clientWidth,wrapper:p.display,bg:s.backgroundColor,wrapperBg:p.backgroundColor,caption:getComputedStyle(e.lastElementChild).backgroundColor}}''');assert geometry['wrapper']=='contents' and all(geometry[k]=='rgba(0, 0, 0, 0)' for k in ['bg','wrapperBg','caption']),geometry;metrics['audibleCard']=geometry;metrics['inlineCategories']=len(ids);snap(w,'inline-audibles.png');check('Inline category select and both wheel directions replace the tiles immediately with no dialog or send; sent and playing card wrappers are transparent on a themed transcript')
+ r=active('ym11');r.locator('[data-menu=Messenger]').click();p.locator('#popmenu [data-cmd="32769"]').first.click();expect(r.locator('.lg-form')).to_be_visible();expect(w).to_have_count(0);expect(p.locator('#win-ym .r-client')).to_be_visible();assert 'snd-11-off' in p.evaluate('fx');r.locator('[name=id]').fill('game_room');r.locator('[name=auto]').check();r.locator('[type=submit]').click();expect(r.locator('.e11-client')).to_be_visible();p.reload();expect(p.locator('#win-ym11 .e11-client')).to_be_visible();expect(p.locator('#win-ym .lg-form')).to_be_visible();expect(p.locator('#win-ym5-login .lg-form')).to_be_visible();check('Sign out closes only that demo edition’s chats; remembered automatic sign-in is honored per edition across reloads');
+ p.evaluate("openIE();jumpSite('animation')");
+ for j,slug in [(7,'green-hill-after-school'),(8,'one-more-crate')]:
+  p.locator('[data-routine-button="'+str(j)+'"]').click();expect(p.locator('#dance-save')).to_have_attribute('download',slug+'.gif');assert p.locator('#dance-art [data-rig=pad-g]').count()==1;p.locator('#dance-art').screenshot(path=O/('live-'+str(j)+'.png'));assert p.locator('#dance-save').evaluate("e=>e.href.startsWith('data:image/gif;')");
+ check('Both game performances are selectable in Internet Explorer and each has its own offline GIF download');assert not errors and not net,(errors,net);b.close()
+(O/'acceptance.json').write_text(json.dumps({'standalone':hashlib.sha256(s.read_bytes()).hexdigest(),'checks':notes,'metrics':metrics,'externalRequests':net,'jsErrors':errors},indent=2)+'\n')

@@ -1,0 +1,98 @@
+{
+  "runtime": "Wine 10.0, 32-bit prefix; Xvfb display 1000x760; network-unshared bubblewrap, loopback only. No identity entered.",
+  "nativeCtrlM": "Ctrl+M did not open an authenticated conversation in the signed-out clients.",
+  "captures": {
+    "5.6-wine-login": {
+      "what": "Full process, sign-in dialog over main frame.",
+      "screenCrop": [
+        710,
+        30,
+        1000,
+        411
+      ],
+      "fullScreenSHA256": "d43331c5fba20834ad4cd842af4c64bcf2778edb74981bdfc74dbc78d43e25c0"
+    },
+    "8.0-wine-sign-in": {
+      "what": "Full process, signed out. Wine/shell/Flash differences; not a chat.",
+      "screenCrop": [
+        737,
+        32,
+        992,
+        760
+      ],
+      "fullScreenSHA256": "689d3616e963aae4e125da453db0c610970dff06662c5346e676982732c88ece"
+    },
+    "11.5-wine-sign-in": {
+      "what": "Full process, signed out. Some branding did not render under Wine.",
+      "screenCrop": [
+        726,
+        32,
+        992,
+        760
+      ],
+      "fullScreenSHA256": "ce29522d0c8fee97268bd3c3b4b95d4339d6344536b0d357de9562e546c73f90"
+    },
+    "5.6-resource-dialog-111": {
+      "what": "Original DLL dialog template hosted in our IMClass, without the application layout handlers.",
+      "screenCrop": [
+        64,
+        110,
+        703,
+        474
+      ],
+      "fullScreenSHA256": "c961570aeaa618a0e99ae8c52e715130f50e2cf9768556da34805f1812ab9153"
+    },
+    "8.0-resource-dialog-666": {
+      "what": "Original child dialog hosted in a test parent; not a fully configured conversation.",
+      "screenCrop": [
+        4,
+        30,
+        606,
+        421
+      ],
+      "fullScreenSHA256": "e0943bd89e152ea34a79fb0d24a250afc0fabf4a5ab1bf68443443f9f38e3ed6"
+    },
+    "5.6-win32-menu-fixture": {
+      "what": "Our owner-draw USER32 geometry fixture with original menu flags, dimensions and BMPs. Not a native client chat.",
+      "screenCrop": [
+        100,
+        95,
+        340,
+        231
+      ],
+      "fullScreenSHA256": "a09e60a14a0ed2352388da1482fe0ac4b72a36a4efc26def6243024c0d7b297a"
+    },
+    "8.0-win32-menu-fixture": {
+      "what": "Same independent USER32 geometry fixture for 8.0; not a screenshot of Messenger.",
+      "screenCrop": [
+        100,
+        95,
+        426,
+        269
+      ],
+      "fullScreenSHA256": "34dd029702728701b8e2930724d5a4113d1444127d6fcac720c8212bc71b5ccd"
+    }
+  },
+  "win32ItemRects": {
+    "5": [
+      "item 1 37 63 67 89",
+      "item 2 37 89 67 115",
+      "item 3 37 115 67 141",
+      "item 4 37 141 67 167",
+      "item 5 37 167 67 193",
+      "item 6 71 63 101 89",
+      "item 7 71 89 101 115",
+      "item 8 71 115 101 141"
+    ],
+    "8": [
+      "item 1 37 63 69 91",
+      "item 2 37 91 69 119",
+      "item 3 37 119 69 147",
+      "item 4 37 147 69 175",
+      "item 5 37 175 69 203",
+      "item 6 37 203 69 231",
+      "item 7 73 63 105 91",
+      "item 8 73 91 105 119"
+    ]
+  }
+}

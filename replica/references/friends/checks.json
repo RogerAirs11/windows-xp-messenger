@@ -1,0 +1,26 @@
+{
+  "backend": "Wrangler local / workerd + SQLite Durable Object",
+  "browsers": "Independent Chromium storage contexts",
+  "passes": [
+    "One-use invitation, separate browser identities, true WebSocket presence",
+    "11.5 \u2194 8.0 direct delivery, typing and no simulated replies",
+    "Native emoticon and Buzz across editions",
+    "Byte-for-byte private file send and download",
+    "One tile click delivers one Audible; both devices play once through ACK, WebSocket echo and redraw; recipient replay stays local",
+    "Shared Snowflakes and two-sided Buzz hit; allowlisted private scene persists independently of message history",
+    "5.6 uses the same real conversation and account",
+    "Picture and custom availability shared with another account",
+    "Invite replay denied, owner-only invitations, member and unauthenticated file isolation",
+    "Server-side block and idempotent send",
+    "Offline delivery, browser recovery, unread inbox and persisted history after reconnect",
+    "Private contact nickname and group are saved on the server for only their owner",
+    "Invisible status and note are not exposed to the other member",
+    "Uploaded picture is the actual 192px client-side crop, not the original photo",
+    "Invitation cancellation, member removal and recovery-key rotation invalidate old grants",
+    "Removal closes only the removed peer\u2019s open windows and tab, clears their draft, updates rosters and keeps the other conversation"
+  ],
+  "pageErrors": [],
+  "servedHTML": "11cb20234f6a8af2d2d1b2ff16c2320059b91f29f5300cdacc4298cc9163ba1e",
+  "workerSha256": "b63c1945fae04788dc4fc034e04916e23b863173a3178ee464cd812fd3fb151b",
+  "clientSha256": "54439a0dbe5c7e5f83598db3d706231c3d8ad8230f6996a8666e080fceb66f68"
+}

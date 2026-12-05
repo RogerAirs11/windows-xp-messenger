@@ -1,0 +1,605 @@
+{
+  "sources": {
+    "hearts-7": {
+      "url": "https://web.archive.org/web/20030707033200id_/http://us.dl1.yimg.com/download.yahoo.com/dl/imv/hearts-7.yim",
+      "sha256": "9d900a63c76613a43b9a76b469caa7ef06696570e5e28db9908ffc5ad15e31cc",
+      "members": [
+        "bgheart1.gif",
+        "ftd.gif",
+        "heart1.gif",
+        "heart2.gif",
+        "imvironments.gif",
+        "kiss.wav",
+        "lips1.gif",
+        "preview.gif",
+        "smallheart1.gif",
+        "hearts.imv"
+      ]
+    },
+    "garfield": {
+      "url": "https://web.archive.org/web/20020816195219id_/http://us.dl1.yimg.com/download.yahoo.com/dl/imv/garfield.yim",
+      "sha256": "d0c242fe694ce92492da102f720b0fb8014e1444e0a3c733132fbc5a1716885b",
+      "members": [
+        "button1.gif",
+        "button2.gif",
+        "floor.gif",
+        "fridge.gif",
+        "fridge2.gif",
+        "garfield.imv",
+        "garfield1a.gif",
+        "gulp.wav",
+        "pop.wav",
+        "preview.gif",
+        "rummage.gif",
+        "sound0.gif",
+        "sound1.gif",
+        "squeak.gif",
+        "stand.gif"
+      ]
+    },
+    "precious-3": {
+      "url": "https://web.archive.org/web/20030707034302id_/http://us.dl1.yimg.com/download.yahoo.com/dl/imv/precious-3.yim",
+      "sha256": "6b8c2e728fe1b471ea15d5b1f7c926a26ba7cba9e90f6dce7947ba9e0b8d4088",
+      "members": [
+        "butterfly.gif",
+        "giggles.wav",
+        "hborder.gif",
+        "img1.gif",
+        "img2.gif",
+        "img3.gif",
+        "img4.gif",
+        "img5.gif",
+        "logo.gif",
+        "preview.gif",
+        "title1.gif",
+        "title2.gif",
+        "title3.gif",
+        "title4.gif",
+        "title5.gif",
+        "vborder.gif",
+        "precious.imv"
+      ]
+    },
+    "magiccrystalball": {
+      "url": "https://web.archive.org/web/20020628090238id_/http://us.dl1.yimg.com/download.yahoo.com/dl/imv/magiccrystalball.yim",
+      "sha256": "f7b6b215978422d41ee67c4bf45ca23c9ebf9cf3fb2601fccdebb797aea5102f",
+      "members": [
+        "ball.gif",
+        "fx.wav",
+        "hand1.gif",
+        "hand2.gif",
+        "magiccrystalball.imv",
+        "poof.gif",
+        "sound0.gif",
+        "sound1.gif"
+      ]
+    },
+    "fishtank": {
+      "url": "https://web.archive.org/web/20020802224558id_/http://us.dl1.yimg.com/download.yahoo.com/dl/imv/fishtank.yim",
+      "sha256": "b95abd8eda6d75143558e678b9312f05f99f43162876dce03db0c56949b62799",
+      "members": [
+        "backgr3.gif",
+        "bubbles1.gif",
+        "bubbles2.gif",
+        "bubbles3.gif",
+        "fish1.gif",
+        "fish2.gif",
+        "fish3.gif",
+        "fish4.gif",
+        "fishtank.imv",
+        "plant1.gif",
+        "plant2a.gif",
+        "plant3.gif",
+        "preview.gif",
+        "rock2.gif",
+        "top3.gif"
+      ]
+    },
+    "base": {
+      "file": "eight-named/%MAINDIR%/Media/misc/login.swf",
+      "sha256": "d6a7f0f88b9cc3020e04444c3dd4b0f2dc0bed632de6657329d442f1ad1ecb2e",
+      "rate": 24,
+      "labels": {
+        "asleep": 1,
+        "connecting": 3,
+        "awaking": 5,
+        "connected": 51
+      }
+    },
+    "berry": {
+      "file": "eleven-named/%MAINDIR%/skins/Glossy Berry/animation/login.swf",
+      "sha256": "eea7c52dc8a058bbf4a92d0265c2fe772cb0f5ef09551cb1d4fc3b40c5940caf",
+      "rate": 24,
+      "labels": {
+        "asleep": 1,
+        "connecting": 3,
+        "awaking": 5,
+        "connected": 51
+      }
+    },
+    "crystal-gallery": {
+      "url": "https://www.geocities.ws/nick007_k/Mcb.gif",
+      "sha256": "5beb6b2dc7d0100507a2bcbc2d654387707c18ef30cfdce42ae22b28c597e809",
+      "dimensions": [
+        160,
+        100
+      ]
+    }
+  },
+  "files": {
+    "hearts-bgheart1.gif": {
+      "source": "hearts-7.yim / bgheart1.gif",
+      "method": "original file, unmodified",
+      "size": 4346,
+      "sha256": "4fca15b51fc0d199d736c89878c08593f2df9b15dbd249fad6f204d565b76fa6"
+    },
+    "hearts-heart1.gif": {
+      "source": "hearts-7.yim / heart1.gif",
+      "method": "original file, unmodified",
+      "size": 615,
+      "sha256": "b3b2cdcd88ea6ef663f3ac91ffb342c1908d9c053fb291fde8c88dba8f768ada"
+    },
+    "hearts-heart2.gif": {
+      "source": "hearts-7.yim / heart2.gif",
+      "method": "original file, unmodified",
+      "size": 327,
+      "sha256": "a3279f92f4d5a27e2860920babc3d63d31ccdaf533ff8164341090c777553612"
+    },
+    "hearts-kiss.wav": {
+      "source": "hearts-7.yim / kiss.wav",
+      "method": "original file, unmodified",
+      "size": 14032,
+      "sha256": "d23a5f79fb405dd6b505f216db85436d16107e2c5edea2a02d61f4d533636f92"
+    },
+    "hearts-lips1.gif": {
+      "source": "hearts-7.yim / lips1.gif",
+      "method": "original file, unmodified",
+      "size": 3544,
+      "sha256": "9495762c7cdf32cdb62a022b53e642fab0725393b487efad76d3bf1ca244027e"
+    },
+    "hearts-preview.gif": {
+      "source": "hearts-7.yim / preview.gif",
+      "method": "original file, unmodified",
+      "size": 7676,
+      "sha256": "31ac13bfd18d0aa18ec3b3a86e1e3d029ea9fb2223aa1a99f2b69a7f2b2e526c"
+    },
+    "hearts-smallheart1.gif": {
+      "source": "hearts-7.yim / smallheart1.gif",
+      "method": "original file, unmodified",
+      "size": 327,
+      "sha256": "a3279f92f4d5a27e2860920babc3d63d31ccdaf533ff8164341090c777553612"
+    },
+    "hearts-gallery.png": {
+      "source": "hearts-7.yim",
+      "method": "cropped original preview",
+      "size": 3729,
+      "sha256": "1381f96f1293eef464c7c65e102cbbc5b35faa57da7696407802250af5ea51d2"
+    },
+    "garfield-floor.gif": {
+      "source": "garfield.yim / floor.gif",
+      "method": "original file, unmodified",
+      "size": 1353,
+      "sha256": "b1a90fda09b3bef003568672833bfe5c5d30be4e4bf9f567ad590315cdea00ac"
+    },
+    "garfield-fridge.gif": {
+      "source": "garfield.yim / fridge.gif",
+      "method": "original file, unmodified",
+      "size": 3916,
+      "sha256": "24ea320bb1ed464dc9f114fccd51d7cefe96ad511abf08d0cd7f4a599737859b"
+    },
+    "garfield-fridge2.gif": {
+      "source": "garfield.yim / fridge2.gif",
+      "method": "original file, unmodified",
+      "size": 1121,
+      "sha256": "0ce0807023eee074c940e0860e5bfadcdec1997feb3e36fc40602d78be4bd72c"
+    },
+    "garfield-garfield1a.gif": {
+      "source": "garfield.yim / garfield1a.gif",
+      "method": "original file, unmodified",
+      "size": 23930,
+      "sha256": "5c2b1fb47bb9a5d954e1d5cfe445c98e05edc0ec6a02ce5dc0ecda2867650144"
+    },
+    "garfield-gulp.wav": {
+      "source": "garfield.yim / gulp.wav",
+      "method": "original file, unmodified",
+      "size": 5424,
+      "sha256": "7bbd1212476441e99bbec2a2291ec93a3b2e9fe5f0ca92b808d4e9dc8b840043"
+    },
+    "garfield-pop.wav": {
+      "source": "garfield.yim / pop.wav",
+      "method": "original file, unmodified",
+      "size": 11818,
+      "sha256": "882cec8fcda944b46b24d67f48b910c15ca838d61be5e679e247f23f91a096c4"
+    },
+    "garfield-preview.gif": {
+      "source": "garfield.yim / preview.gif",
+      "method": "original file, unmodified",
+      "size": 10193,
+      "sha256": "dbc483df8db40b67c247c5d8aa3e42a2c94daf99014cb3619d68217909ced975"
+    },
+    "garfield-rummage.gif": {
+      "source": "garfield.yim / rummage.gif",
+      "method": "original file, unmodified",
+      "size": 5877,
+      "sha256": "5c7e25eff68c84fc129ac1542ff896dff37545c8d30a694b8e609a05c03454b6"
+    },
+    "garfield-squeak.gif": {
+      "source": "garfield.yim / squeak.gif",
+      "method": "original file, unmodified",
+      "size": 898,
+      "sha256": "585aa4b65f90227d9285c65906280d9398b481286b5b6210999165cb4c490c0e"
+    },
+    "garfield-stand.gif": {
+      "source": "garfield.yim / stand.gif",
+      "method": "original file, unmodified",
+      "size": 2536,
+      "sha256": "035a1c7c1e336b4c28386315c1f886bb415f62ce0dd1875088f8323023a23470"
+    },
+    "garfield-garfield1a-reduced.png": {
+      "source": "garfield.yim / garfield1a.gif",
+      "method": "first frame for reduced motion",
+      "size": 4127,
+      "sha256": "1330dd948aac1226e62f2fdc6028019699c03d2d75a48b52f31c8bad4722acd4"
+    },
+    "garfield-rummage-reduced.png": {
+      "source": "garfield.yim / rummage.gif",
+      "method": "first frame for reduced motion",
+      "size": 3585,
+      "sha256": "90b8cb871c6fb73fb1fd5614fe7c45cc86424ad7733009bb36c70e7aba6cb054"
+    },
+    "garfield-gallery.png": {
+      "source": "garfield.yim",
+      "method": "cropped original preview",
+      "size": 5861,
+      "sha256": "ff224994a78973ecb6a72a7b8eeabbb1b8abf7149131d4bf3e32c3346b0b3f6c"
+    },
+    "precious-butterfly.gif": {
+      "source": "precious-3.yim / butterfly.gif",
+      "method": "original file, unmodified",
+      "size": 1405,
+      "sha256": "c580db258906f82b1061f08a8bc0d2bbd76e67e87e78fb3041496cf67e458837"
+    },
+    "precious-giggles.wav": {
+      "source": "precious-3.yim / giggles.wav",
+      "method": "original file, unmodified",
+      "size": 45748,
+      "sha256": "97847819a46ea3fe86f9bf1cef28647c9d9b46dfb0c6c3e2ebd775e5bc2f77a0"
+    },
+    "precious-hborder.gif": {
+      "source": "precious-3.yim / hborder.gif",
+      "method": "original file, unmodified",
+      "size": 10393,
+      "sha256": "b74bf70823e06d4ae98173e2b6dded617456dbb45f34c91f57148ee9dbc6ccb4"
+    },
+    "precious-img1.gif": {
+      "source": "precious-3.yim / img1.gif",
+      "method": "original file, unmodified",
+      "size": 11112,
+      "sha256": "85a931f1416fb2dc0ae495a2bf58baa667d4e8385d47bd7582dfecf5532ff574"
+    },
+    "precious-img2.gif": {
+      "source": "precious-3.yim / img2.gif",
+      "method": "original file, unmodified",
+      "size": 12495,
+      "sha256": "140850bffeda9429c2f73f5a60510382632e020f82a3f551b6e6984d4fc63824"
+    },
+    "precious-img3.gif": {
+      "source": "precious-3.yim / img3.gif",
+      "method": "original file, unmodified",
+      "size": 8932,
+      "sha256": "b8f3458fbdd5d8b24ca685a6861c7c5672df48c5811891fb4e7447071268e53d"
+    },
+    "precious-img4.gif": {
+      "source": "precious-3.yim / img4.gif",
+      "method": "original file, unmodified",
+      "size": 7651,
+      "sha256": "5302877443dcb327ba1f94291f502e99a6a0ba5fd40445ecae368d018c5689d5"
+    },
+    "precious-img5.gif": {
+      "source": "precious-3.yim / img5.gif",
+      "method": "original file, unmodified",
+      "size": 6628,
+      "sha256": "0c79e77d1209c775d7e7477f156ad01a9a0f56ed6a0888bcc3035f852aebeceb"
+    },
+    "precious-logo.gif": {
+      "source": "precious-3.yim / logo.gif",
+      "method": "original file, unmodified",
+      "size": 2177,
+      "sha256": "c36783ab82abe87d383e6c6088f5de6e95584b0b97590040ef0df4b526af321d"
+    },
+    "precious-preview.gif": {
+      "source": "precious-3.yim / preview.gif",
+      "method": "original file, unmodified",
+      "size": 10544,
+      "sha256": "1571b8188ee457210e53a5bed06c47f31be8d0ada7373d8b638ef31f395556d5"
+    },
+    "precious-title1.gif": {
+      "source": "precious-3.yim / title1.gif",
+      "method": "original file, unmodified",
+      "size": 781,
+      "sha256": "b720c226fbe090fab5d0d7dc5198060dfd4082c26109bd8dd6af907c53b6fdf4"
+    },
+    "precious-title2.gif": {
+      "source": "precious-3.yim / title2.gif",
+      "method": "original file, unmodified",
+      "size": 809,
+      "sha256": "33819a742e7ab6d67eee831f2cd4356b0d46322c06272f7c1fa66f62f26a0459"
+    },
+    "precious-title3.gif": {
+      "source": "precious-3.yim / title3.gif",
+      "method": "original file, unmodified",
+      "size": 585,
+      "sha256": "73fc2603b567324bd47d60f7223e5bc25de9404bdb63c89df40cecf41a3685e5"
+    },
+    "precious-title4.gif": {
+      "source": "precious-3.yim / title4.gif",
+      "method": "original file, unmodified",
+      "size": 475,
+      "sha256": "030aabca69ca87cd5ddb3cc21553e17eb220d8549a94799daf71c5be04538418"
+    },
+    "precious-title5.gif": {
+      "source": "precious-3.yim / title5.gif",
+      "method": "original file, unmodified",
+      "size": 754,
+      "sha256": "26b542f572c251f8dbb22c4f13446380f053e7dd49f39ebaf1eb5c4db87f4fa7"
+    },
+    "precious-vborder.gif": {
+      "source": "precious-3.yim / vborder.gif",
+      "method": "original file, unmodified",
+      "size": 8959,
+      "sha256": "7dbcf62cf9d636026aed5ff39cf9491028199ab1b5d9937eed9d215d0eb603a4"
+    },
+    "precious-gallery.png": {
+      "source": "precious-3.yim",
+      "method": "cropped original preview",
+      "size": 8515,
+      "sha256": "3251b95f2f1650a53aed21e3e700b2b72014647e28f43754a69b2d0d5158d081"
+    },
+    "crystal-ball.gif": {
+      "source": "magiccrystalball.yim / ball.gif",
+      "method": "original file, unmodified",
+      "size": 16802,
+      "sha256": "d6ec32697109fed4348c197498e36f50b357e6589d1809e220cf2e7348d466f1"
+    },
+    "crystal-fx.wav": {
+      "source": "magiccrystalball.yim / fx.wav",
+      "method": "original file, unmodified",
+      "size": 55852,
+      "sha256": "e5f13ff5c0623b0642dc5466ca678109ca58f6f2bb24315c52dfae62b1faee94"
+    },
+    "crystal-hand1.gif": {
+      "source": "magiccrystalball.yim / hand1.gif",
+      "method": "original file, unmodified",
+      "size": 3849,
+      "sha256": "87c509a2365c733a2af075a7fd120d225aafd78c09a66da198f30c7cf3930da4"
+    },
+    "crystal-hand2.gif": {
+      "source": "magiccrystalball.yim / hand2.gif",
+      "method": "original file, unmodified",
+      "size": 6869,
+      "sha256": "8885e2e862a1d79e4889cd75b171832c7817e480125e1ee5ccec6fd8b973e403"
+    },
+    "crystal-poof.gif": {
+      "source": "magiccrystalball.yim / poof.gif",
+      "method": "original file, unmodified",
+      "size": 17867,
+      "sha256": "d948df64f6c7c57c2db38e465148d6fd7201e33a093d2c1eab8465e83c214463"
+    },
+    "crystal-hand2-reduced.png": {
+      "source": "magiccrystalball.yim / hand2.gif",
+      "method": "first frame for reduced motion",
+      "size": 8300,
+      "sha256": "b9d9f36feec7da787a984e4a7ab4cf21e0f03de53396eb2e2fc847697b3243a7"
+    },
+    "crystal-poof-reduced.png": {
+      "source": "magiccrystalball.yim / poof.gif",
+      "method": "first frame for reduced motion",
+      "size": 377,
+      "sha256": "c6ea4621ee6a4f0222f0e872fcbb4f2d77dd9c78bf5e2909f1a8acdad9450393"
+    },
+    "crystal-gallery.png": {
+      "source": "https://www.geocities.ws/nick007_k/Mcb.gif",
+      "method": "crop of contemporary 160 \u00d7 100 gallery reference, not a mockup",
+      "size": 11435,
+      "sha256": "6f95b72553f4f189c505156dab17bf7a703e7104f72c7a07f642cbef63874abc"
+    },
+    "doodle-gallery.gif": {
+      "source": "https://web.archive.org/web/20091225055707id_/http://us.i1.yimg.com/us.yimg.com/i/mesg/insider/doodle_gallery.gif",
+      "method": "original file, unmodified",
+      "size": 9758,
+      "sha256": "404851d99ed5519e054475177e201fa874ff8f1d8788c643d9c0beb058e51f6e"
+    },
+    "snd-5-on.wav": {
+      "source": "five: Media/knock.wav",
+      "method": "original file, unmodified",
+      "size": 6224,
+      "sha256": "07d81f817780a43ba9c05355356d188899d0e647b80e7e162e3394e958b6994f"
+    },
+    "snd-5-off.wav": {
+      "source": "five: Media/door.wav",
+      "method": "original file, unmodified",
+      "size": 14352,
+      "sha256": "34f6da85ba8d8a8a3d3264ac0cf454cc26191eaa801ef2d739dd72beab18f8ba"
+    },
+    "snd-5-buzz.wav": {
+      "source": "five: Media/doorbell.wav",
+      "method": "original file, unmodified",
+      "size": 21212,
+      "sha256": "3ff7dc1e91774306357f3d4037d89e0d98fda1cc960316f58bc9a749cc71975a"
+    },
+    "snd-5-im.wav": {
+      "source": "five: Media/chimeup.wav",
+      "method": "original file, unmodified",
+      "size": 7832,
+      "sha256": "f67bb9f035a1f5d7e021a54d9ee5e229e255645b38ff684e926e70f63d25874f"
+    },
+    "snd-8-on.wav": {
+      "source": "eight: Media/knock.wav",
+      "method": "original file, unmodified",
+      "size": 158476,
+      "sha256": "cd41e4386ac3d5839a4fc5c9365e0c5ee6024a7fa76a65e1e1a091729ee85d2e"
+    },
+    "snd-8-off.wav": {
+      "source": "eight: Media/door.wav",
+      "method": "original file, unmodified",
+      "size": 129800,
+      "sha256": "f2a56b0407e71d5db2749ee26ab68d79db7f6ee0cead38f4e5c4a5185cd13eca"
+    },
+    "snd-8-buzz.wav": {
+      "source": "eight: Media/doorbell.wav",
+      "method": "original file, unmodified",
+      "size": 108076,
+      "sha256": "a0abfeea17c8cacbb156b35d398ab803d2b62fa560f8af4b9e2adb6419681802"
+    },
+    "snd-8-im.wav": {
+      "source": "eight: Media/chimeup.wav",
+      "method": "original file, unmodified",
+      "size": 24452,
+      "sha256": "1a56379c49147f898f768a7c23f8741e5c2488f9ca2c5adad4f47dc998826e71"
+    },
+    "snd-11-on.wav": {
+      "source": "eleven: Media/online.wav",
+      "method": "original file, unmodified",
+      "size": 158476,
+      "sha256": "cd41e4386ac3d5839a4fc5c9365e0c5ee6024a7fa76a65e1e1a091729ee85d2e"
+    },
+    "snd-11-off.wav": {
+      "source": "eleven: Media/offline.wav",
+      "method": "original file, unmodified",
+      "size": 129800,
+      "sha256": "f2a56b0407e71d5db2749ee26ab68d79db7f6ee0cead38f4e5c4a5185cd13eca"
+    },
+    "snd-11-buzz.wav": {
+      "source": "eleven: Media/buzz.wav",
+      "method": "original file, unmodified",
+      "size": 108076,
+      "sha256": "a0abfeea17c8cacbb156b35d398ab803d2b62fa560f8af4b9e2adb6419681802"
+    },
+    "snd-11-im.wav": {
+      "source": "eleven: Media/message.wav",
+      "method": "original file, unmodified",
+      "size": 24452,
+      "sha256": "1a56379c49147f898f768a7c23f8741e5c2488f9ca2c5adad4f47dc998826e71"
+    },
+    "login-base-asleep.webp": {
+      "source": "eight-named/%MAINDIR%/Media/misc/login.swf",
+      "method": "FFDec alpha frames, 95 at original 24 fps, lossless WebP",
+      "size": 33744,
+      "sha256": "a57a297a303a1e382a26f7605f6b45a946d40a9b8b54cec6ab515123503e26b0"
+    },
+    "login-base-asleep-still.png": {
+      "source": "eight-named/%MAINDIR%/Media/misc/login.swf",
+      "method": "exact first rendered frame for reduced motion",
+      "size": 6508,
+      "sha256": "eb33157ee9f3a1347b0d8df62b5f582f85fac6f5e82b65ac705085a41502efb6"
+    },
+    "login-base-connecting.webp": {
+      "source": "eight-named/%MAINDIR%/Media/misc/login.swf",
+      "method": "FFDec alpha frames, 60 at original 24 fps, lossless WebP",
+      "size": 47870,
+      "sha256": "c4820ef8d0c8f4a7886a989f83071506aed86d8d935721fd08331033dbe5905d"
+    },
+    "login-base-connecting-still.png": {
+      "source": "eight-named/%MAINDIR%/Media/misc/login.swf",
+      "method": "exact first rendered frame for reduced motion",
+      "size": 6411,
+      "sha256": "37f7ff1d8e445b077296f7bfa21aac7903f2d698fdb05747ba0ee094a67d74b2"
+    },
+    "login-base-awaking.webp": {
+      "source": "eight-named/%MAINDIR%/Media/misc/login.swf",
+      "method": "FFDec alpha frames, 46 at original 24 fps, lossless WebP",
+      "size": 138108,
+      "sha256": "25d6dac40fb27b80eaa4665ffc8b8326c2c3054a791aa770bfa561c47a371a9b"
+    },
+    "login-base-awaking-still.png": {
+      "source": "eight-named/%MAINDIR%/Media/misc/login.swf",
+      "method": "exact first rendered frame for reduced motion",
+      "size": 7012,
+      "sha256": "43115d3ee8fc441f3119298cc271f4eab6d177a584c5eb1a3a8158af486f9a16"
+    },
+    "login-base-connected.webp": {
+      "source": "eight-named/%MAINDIR%/Media/misc/login.swf",
+      "method": "FFDec alpha frames, 42 at original 24 fps, lossless WebP",
+      "size": 137418,
+      "sha256": "43b9176ad4aaf9ab4b87cadcbc5ad14714d2edb1d514d50d7d69f1c7fc65c149"
+    },
+    "login-base-connected-still.png": {
+      "source": "eight-named/%MAINDIR%/Media/misc/login.swf",
+      "method": "exact first rendered frame for reduced motion",
+      "size": 7423,
+      "sha256": "0e36e3577f68fceddca2bf8351bc4414b66741079e6cdd63eebfde350ee7fc47"
+    },
+    "login-berry-asleep.webp": {
+      "source": "eleven-named/%MAINDIR%/skins/Glossy Berry/animation/login.swf",
+      "method": "FFDec alpha frames, 95 at original 24 fps, lossless WebP",
+      "size": 22330,
+      "sha256": "84cc169ee660522f896ec8dd71f85134ca2dcf26d9304ef8a4a4fa4385b72801"
+    },
+    "login-berry-asleep-still.png": {
+      "source": "eleven-named/%MAINDIR%/skins/Glossy Berry/animation/login.swf",
+      "method": "exact first rendered frame for reduced motion",
+      "size": 5831,
+      "sha256": "aef9a16ba6723415a8b9a60add2a2b15318a07d024e87f7a7a50783c97da3230"
+    },
+    "login-berry-connecting.webp": {
+      "source": "eleven-named/%MAINDIR%/skins/Glossy Berry/animation/login.swf",
+      "method": "FFDec alpha frames, 60 at original 24 fps, lossless WebP",
+      "size": 26918,
+      "sha256": "75544cc4b3b1d8afc509ed44704337b06387cfe3de2c0567dea05c28985d0875"
+    },
+    "login-berry-connecting-still.png": {
+      "source": "eleven-named/%MAINDIR%/skins/Glossy Berry/animation/login.swf",
+      "method": "exact first rendered frame for reduced motion",
+      "size": 5633,
+      "sha256": "3627ce29be5abea02e5823b91fad0f65f17912f6bff8939801727ffde460db76"
+    },
+    "login-berry-awaking.webp": {
+      "source": "eleven-named/%MAINDIR%/skins/Glossy Berry/animation/login.swf",
+      "method": "FFDec alpha frames, 46 at original 24 fps, lossless WebP",
+      "size": 133670,
+      "sha256": "f6ea16bb5d0f8663b02c2d14f9096088ecdfeeaac4d1088c37a67114f0a7ef14"
+    },
+    "login-berry-awaking-still.png": {
+      "source": "eleven-named/%MAINDIR%/skins/Glossy Berry/animation/login.swf",
+      "method": "exact first rendered frame for reduced motion",
+      "size": 6305,
+      "sha256": "0aecd3b501f3122de21a046daaa58ca8c9ac704e0d98f7f7871499b642b4a31c"
+    },
+    "login-berry-connected.webp": {
+      "source": "eleven-named/%MAINDIR%/skins/Glossy Berry/animation/login.swf",
+      "method": "FFDec alpha frames, 42 at original 24 fps, lossless WebP",
+      "size": 134442,
+      "sha256": "3af281cf7704d3dfe14101f1de20ae7cbe5ff6cfcb54e579babd847ab5aba561"
+    },
+    "login-berry-connected-still.png": {
+      "source": "eleven-named/%MAINDIR%/skins/Glossy Berry/animation/login.swf",
+      "method": "exact first rendered frame for reduced motion",
+      "size": 6728,
+      "sha256": "c519f7cf73efefb92de3958fe3557ffc44ac7baa4dded93309ab6ecf3250e3dc"
+    },
+    "login-5-connecting.webp": {
+      "source": "5.6 res_msgr.dll / AVI 461",
+      "method": "original AVI frames, 80 \u00d7 80, 6 fps",
+      "size": 7566,
+      "sha256": "199cdf48daeda2304b7de8e3aaaf060455f380c38c0ce1256626dcbd2e8a67cc"
+    },
+    "login-5-still.png": {
+      "source": "5.6 res_msgr.dll / AVI 461",
+      "method": "first frame",
+      "size": 4409,
+      "sha256": "0f55514200a23668f0ff887cb42699aca6a36b6e610cfc1f9a1c06be47821c9f"
+    },
+    "scene-audio0.gif": {
+      "source": "magiccrystalball.yim / sound0.gif",
+      "method": "unmodified in-theme sound control",
+      "size": 149,
+      "sha256": "46f4cdd81277734553b96f3e9db2b5eec20e4d8cab8a083fd7c3dad206b11f02"
+    },
+    "scene-audio1.gif": {
+      "source": "magiccrystalball.yim / sound1.gif",
+      "method": "unmodified in-theme sound control",
+      "size": 137,
+      "sha256": "1def118d4b1e9caa4d0e3ccb496b96ded1722e2a830971ec852b357ab456685a"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "standalone": "c07b1eb104143f9928a6aba4c73572dba84adde7b86ad2c0e88a3c74ba3afb9c",
+  "touchPreview": true,
+  "cards": {
+    "green-hill-after-school": {
+      "svgImages": 4,
+      "allAnimatedNodesMounted": true,
+      "sampledFrame": 84,
+      "browserVsGIFMeanPixelDifference": 6.22,
+      "browserVsGIFCorrelation": 0.9833,
+      "actualDownloadSHA256": "fc4bcf5f04e8125eee305d06c52001ce1656708d8e45138e900c8a70759b9ac1"
+    },
+    "one-more-crate": {
+      "svgImages": 4,
+      "allAnimatedNodesMounted": true,
+      "sampledFrame": 161,
+      "browserVsGIFMeanPixelDifference": 6.53,
+      "browserVsGIFCorrelation": 0.9648,
+      "actualDownloadSHA256": "b48ca2f2909e5138a68fd075ff8437601d59e1246ad9e38d7bcdbcc1614a6659"
+    }
+  },
+  "jsErrors": []
+}

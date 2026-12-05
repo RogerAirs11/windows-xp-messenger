@@ -1,0 +1,116 @@
+{
+  "build": "b06b0652f1839963c78e54e515a4d88ba62d37d7e2131451b5498550fa16acab",
+  "standalone": "95559dcf6f59b70408760501f7a4fc0e841c0b648362ee5063b34cff2b02bc53",
+  "passes": [
+    "8.0 starts without banner or expanded modules, both can be restored; compact 11.5 roster banner and controls fit",
+    "Fresh double-click height in all three clients, equal 96px pairs on both applicable releases, inline palette pixels move without hover; reduced-motion stills and insertion work",
+    "All five recovered IMVironments load from local bytes; real scenes persist per buddy/release, Chococat replaces faces, Buzz plays scene-specific art, None restores ordinary chat",
+    "Rapid separate tile clicks queue and finish once each; library selection is safe and its Send action delivers once; explicit transcript replay only; no history autoplay on reopening",
+    "All three new illustrated stories selectable in the live Music Room, with matching offline GIF downloads"
+  ],
+  "size": {
+    "5": [
+      424,
+      372
+    ],
+    "8": [
+      464,
+      418
+    ],
+    "11": [
+      480,
+      564
+    ]
+  },
+  "portraits": {
+    "8": [
+      [
+        96,
+        96
+      ],
+      [
+        96,
+        96
+      ]
+    ],
+    "11": [
+      [
+        96,
+        96
+      ],
+      [
+        96,
+        96
+      ]
+    ]
+  },
+  "palette": {
+    "5": {
+      "gridTiles": 35,
+      "animatedSources": 17,
+      "distinctPaintedSamples": 7,
+      "reducedMotionStable": true
+    },
+    "8": {
+      "gridTiles": 54,
+      "animatedSources": 54,
+      "distinctPaintedSamples": 7,
+      "reducedMotionStable": true
+    },
+    "11": {
+      "gridTiles": 40,
+      "animatedSources": 40,
+      "distinctPaintedSamples": 7,
+      "reducedMotionStable": true
+    }
+  },
+  "dock": {
+    "dock": 27,
+    "bottomGap": 0,
+    "seam": 0,
+    "color": "rgb(249, 249, 242)",
+    "body": "rgb(249, 249, 242)"
+  },
+  "scenes": {
+    "fishtank": {
+      "release": 5,
+      "loadedPieces": 7,
+      "host": 399
+    },
+    "leaves": {
+      "release": 8,
+      "loadedPieces": 11,
+      "host": 331
+    },
+    "snowflake": {
+      "release": 11,
+      "loadedPieces": 16,
+      "host": 351,
+      "buzz": "sc-piece sc-fx sc-splat"
+    },
+    "peanuts": {
+      "release": 5,
+      "loadedPieces": 3,
+      "host": 399,
+      "buzz": "sc-piece sc-fx sc-mailbox"
+    },
+    "hellokitty": {
+      "release": 8,
+      "loadedPieces": 3,
+      "host": 331,
+      "buzz": "sc-piece sc-fx sc-choco sc-catch"
+    }
+  },
+  "decodedSounds": {
+    "leaves-wind": {
+      "seconds": 2.4355102040816328,
+      "peak": 0.7897251844406128
+    },
+    "snowflake-splat": {
+      "seconds": 0.3250793650793651,
+      "peak": 1.109466552734375
+    }
+  },
+  "externalRequests": [],
+  "jsErrors": []
+}

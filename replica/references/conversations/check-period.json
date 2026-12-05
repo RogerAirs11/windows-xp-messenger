@@ -1,0 +1,29 @@
+{
+  "build": "b06b0652f1839963c78e54e515a4d88ba62d37d7e2131451b5498550fa16acab",
+  "report": {
+    "evidence": {
+      "grid5": [
+        7,
+        5,
+        30,
+        26
+      ],
+      "grid8": [
+        9,
+        6,
+        32,
+        28
+      ],
+      "firstPageExactFraction": 1.0,
+      "firstPageMae": 0.0
+    },
+    "checked": [
+      "35 and 54 column-major menu items",
+      "117 installed 11.5 tiles in 40/40/37 pages",
+      "stock HTML independent raster comparison, animated hover, recent strip, replace selection",
+      "optional 35px SmileySearch field"
+    ]
+  },
+  "externalRequests": [],
+  "jsErrors": []
+}

@@ -1,0 +1,16 @@
+.im8{--tool-n:var(--a-imx-8-i-tooln);--tool-h:var(--a-imx-8-i-toolh);--tool-p:var(--a-imx-8-i-toolp);--callbg:var(--a-imx-8-i-callbase)}
+.im8 .im8-tools [data-act=plugin]{--gn:var(--a-imx-8-i-pluginn);--gh:var(--a-imx-8-i-pluginh);--gd:var(--a-imx-8-i-plugind);}
+.im8 .im8-tools [data-act=webcam]{--gn:var(--a-imx-8-i-webcamn);--gh:var(--a-imx-8-i-webcamh);--gd:var(--a-imx-8-i-webcamd);}
+.im8 .im8-tools [data-act=games]{--gn:var(--a-imx-8-i-gamesn);--gh:var(--a-imx-8-i-gamesh);--gd:var(--a-imx-8-i-gamesd);}
+.im8 .im8-tools [data-act=file]{--gn:var(--a-imx-8-i-filen);--gh:var(--a-imx-8-i-fileh);--gd:var(--a-imx-8-i-filed);}
+.im8 .im8-tools [data-act=photos]{--gn:var(--a-imx-8-i-photosn);--gh:var(--a-imx-8-i-photosh);--gd:var(--a-imx-8-i-photosd);}
+.im8 .im8-tools [data-act=conference]{--gn:var(--a-imx-8-i-conferencen);--gh:var(--a-imx-8-i-conferenceh);--gd:var(--a-imx-8-i-conferenced);}
+.im8 .im8-tools [data-act=call]{--gn:var(--a-imx-8-i-calln);--gh:var(--a-imx-8-i-callh);--gd:var(--a-imx-8-i-calld);}
+:root[data-ym8skin=maverick] .im8{--tool-n:var(--a-imx-8-m-tooln);--tool-h:var(--a-imx-8-m-toolh);--tool-p:var(--a-imx-8-m-toolp);--callbg:var(--a-imx-8-m-callbase)}
+:root[data-ym8skin=maverick] .im8 .im8-tools [data-act=plugin]{--gn:var(--a-imx-8-m-pluginn);--gh:var(--a-imx-8-m-pluginh);--gd:var(--a-imx-8-m-plugind);}
+:root[data-ym8skin=maverick] .im8 .im8-tools [data-act=webcam]{--gn:var(--a-imx-8-m-webcamn);--gh:var(--a-imx-8-m-webcamh);--gd:var(--a-imx-8-m-webcamd);}
+:root[data-ym8skin=maverick] .im8 .im8-tools [data-act=games]{--gn:var(--a-imx-8-m-gamesn);--gh:var(--a-imx-8-m-gamesh);--gd:var(--a-imx-8-m-gamesd);}
+:root[data-ym8skin=maverick] .im8 .im8-tools [data-act=file]{--gn:var(--a-imx-8-m-filen);--gh:var(--a-imx-8-m-fileh);--gd:var(--a-imx-8-m-filed);}
+:root[data-ym8skin=maverick] .im8 .im8-tools [data-act=photos]{--gn:var(--a-imx-8-m-photosn);--gh:var(--a-imx-8-m-photosh);--gd:var(--a-imx-8-m-photosd);}
+:root[data-ym8skin=maverick] .im8 .im8-tools [data-act=conference]{--gn:var(--a-imx-8-m-conferencen);--gh:var(--a-imx-8-m-conferenceh);--gd:var(--a-imx-8-m-conferenced);}
+:root[data-ym8skin=maverick] .im8 .im8-tools [data-act=call]{--gn:var(--a-imx-8-m-calln);--gh:var(--a-imx-8-m-callh);--gd:var(--a-imx-8-m-calld);}

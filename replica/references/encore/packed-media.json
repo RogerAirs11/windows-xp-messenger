@@ -1,0 +1,155 @@
+{
+  "standalone": "95559dcf6f59b70408760501f7a4fc0e841c0b648362ee5063b34cff2b02bc53",
+  "combined": "b06b0652f1839963c78e54e515a4d88ba62d37d7e2131451b5498550fa16acab",
+  "verifiedFiles": 79,
+  "soundsRateChannelsBitsFrames": {
+    "snd-5-on": [
+      11025,
+      1,
+      8,
+      6179
+    ],
+    "snd-5-off": [
+      11025,
+      1,
+      8,
+      14307
+    ],
+    "snd-5-im": [
+      11025,
+      1,
+      8,
+      7788
+    ],
+    "snd-5-buzz": [
+      22050,
+      1,
+      8,
+      21168
+    ],
+    "snd-8-on": [
+      44100,
+      2,
+      16,
+      39608
+    ],
+    "snd-8-off": [
+      44100,
+      2,
+      16,
+      32439
+    ],
+    "snd-8-im": [
+      44100,
+      2,
+      16,
+      6102
+    ],
+    "snd-8-buzz": [
+      44100,
+      2,
+      16,
+      27008
+    ],
+    "snd-11-on": [
+      44100,
+      2,
+      16,
+      39608
+    ],
+    "snd-11-off": [
+      44100,
+      2,
+      16,
+      32439
+    ],
+    "snd-11-im": [
+      44100,
+      2,
+      16,
+      6102
+    ],
+    "snd-11-buzz": [
+      44100,
+      2,
+      16,
+      27008
+    ]
+  },
+  "originalPresenceAndDing0811Match": true,
+  "originalSourceComparisons": true,
+  "login": {
+    "login-berry-asleep": {
+      "distinct": 48,
+      "ms": 3958,
+      "size": [
+        150,
+        120
+      ]
+    },
+    "login-5-connecting": {
+      "distinct": 2,
+      "ms": 333,
+      "size": [
+        80,
+        80
+      ]
+    },
+    "login-base-connecting": {
+      "distinct": 59,
+      "ms": 2500,
+      "size": [
+        150,
+        120
+      ]
+    },
+    "login-berry-awaking": {
+      "distinct": 45,
+      "ms": 1917,
+      "size": [
+        150,
+        120
+      ]
+    },
+    "login-base-asleep": {
+      "distinct": 48,
+      "ms": 3958,
+      "size": [
+        150,
+        120
+      ]
+    },
+    "login-base-connected": {
+      "distinct": 38,
+      "ms": 1750,
+      "size": [
+        150,
+        120
+      ]
+    },
+    "login-base-awaking": {
+      "distinct": 45,
+      "ms": 1917,
+      "size": [
+        150,
+        120
+      ]
+    },
+    "login-berry-connected": {
+      "distinct": 38,
+      "ms": 1750,
+      "size": [
+        150,
+        120
+      ]
+    },
+    "login-berry-connecting": {
+      "distinct": 59,
+      "ms": 2500,
+      "size": [
+        150,
+        120
+      ]
+    }
+  }
+}

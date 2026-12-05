@@ -1,0 +1,27 @@
+{
+  "build": "b84dd85859bc8a55071b34d840d3fcf48139029382a6b1feccfb517b9379fff9",
+  "report": {
+    "libraryIDsVisited": 147,
+    "offlineBrowserDecode": {
+      "movies": 146,
+      "maxDurationDifferenceSeconds": 0.008
+    },
+    "actualPlaybackOn11": {
+      "elapsed": 1.77,
+      "peakSampledRMS": 0.13208,
+      "visibleFrames": 18,
+      "videoTracks": 1,
+      "audioTracks": 1
+    },
+    "checked": [
+      "all library pages, locale/set/search, two partial-source labels in catalog",
+      "strip and library Send; playback from shelf, library and transcript",
+      "original audio track measured during real unmuted playback",
+      "stops on request, selection, tab switch, minimize or close",
+      "outstanding library closes with owner; replay cards persist after reload",
+      "8.0 playback and desktop mute"
+    ]
+  },
+  "externalRequests": [],
+  "jsErrors": []
+}

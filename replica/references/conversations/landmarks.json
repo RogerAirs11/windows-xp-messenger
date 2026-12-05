@@ -1,0 +1,372 @@
+{
+  "5": {
+    "referenceCrop": [
+      0,
+      70,
+      169,
+      118
+    ],
+    "displayWidthRatio": 0.39858490566037735,
+    "estimatedGlyphScale": 0.4086,
+    "landmarks": [
+      {
+        "tool": "file",
+        "periodThumbXY": [
+          2,
+          22
+        ],
+        "normalizedLiveXY": [
+          1.99,
+          21.52
+        ],
+        "deltaThumbnailPx": [
+          -0.01,
+          -0.48
+        ],
+        "correlation": 0.764
+      },
+      {
+        "tool": "webcam",
+        "periodThumbXY": [
+          21,
+          22
+        ],
+        "normalizedLiveXY": [
+          21.52,
+          21.52
+        ],
+        "deltaThumbnailPx": [
+          0.52,
+          -0.48
+        ],
+        "correlation": 0.818
+      },
+      {
+        "tool": "voice",
+        "periodThumbXY": [
+          41,
+          22
+        ],
+        "normalizedLiveXY": [
+          41.05,
+          21.52
+        ],
+        "deltaThumbnailPx": [
+          0.05,
+          -0.48
+        ],
+        "correlation": 0.87
+      },
+      {
+        "tool": "invite",
+        "periodThumbXY": [
+          61,
+          22
+        ],
+        "normalizedLiveXY": [
+          60.58,
+          21.52
+        ],
+        "deltaThumbnailPx": [
+          -0.42,
+          -0.48
+        ],
+        "correlation": 0.824
+      },
+      {
+        "tool": "ignore",
+        "periodThumbXY": [
+          81,
+          22
+        ],
+        "normalizedLiveXY": [
+          80.12,
+          21.52
+        ],
+        "deltaThumbnailPx": [
+          -0.88,
+          -0.48
+        ],
+        "correlation": 0.833
+      }
+    ],
+    "paneEdges": {
+      "order": [
+        "historyTop",
+        "historyBottom",
+        "entryTop",
+        "entryBottom"
+      ],
+      "approximatePeriodY": [
+        47,
+        83.5,
+        94,
+        112
+      ],
+      "normalizedLiveY": [
+        39.0,
+        90.33,
+        100.0,
+        113.33
+      ],
+      "deltaThumbnailPx": [
+        -8.0,
+        6.83,
+        6.0,
+        1.33
+      ]
+    }
+  },
+  "8": {
+    "referenceCrop": [
+      0,
+      0,
+      222,
+      64
+    ],
+    "displayWidthRatio": 0.47844827586206895,
+    "estimatedGlyphScale": 0.4809,
+    "landmarks": [
+      {
+        "tool": "plugin",
+        "periodThumbXY": [
+          46,
+          26
+        ],
+        "normalizedLiveXY": [
+          45.93,
+          26.31
+        ],
+        "deltaThumbnailPx": [
+          -0.07,
+          0.31
+        ],
+        "correlation": 0.865
+      },
+      {
+        "tool": "webcam",
+        "periodThumbXY": [
+          71,
+          26
+        ],
+        "normalizedLiveXY": [
+          71.29,
+          26.31
+        ],
+        "deltaThumbnailPx": [
+          0.29,
+          0.31
+        ],
+        "correlation": 0.893
+      },
+      {
+        "tool": "games",
+        "periodThumbXY": [
+          96,
+          26
+        ],
+        "normalizedLiveXY": [
+          96.17,
+          26.31
+        ],
+        "deltaThumbnailPx": [
+          0.17,
+          0.31
+        ],
+        "correlation": 0.894
+      },
+      {
+        "tool": "file",
+        "periodThumbXY": [
+          121,
+          26
+        ],
+        "normalizedLiveXY": [
+          121.53,
+          26.31
+        ],
+        "deltaThumbnailPx": [
+          0.53,
+          0.31
+        ],
+        "correlation": 0.832
+      },
+      {
+        "tool": "photos",
+        "periodThumbXY": [
+          146,
+          26
+        ],
+        "normalizedLiveXY": [
+          146.88,
+          26.31
+        ],
+        "deltaThumbnailPx": [
+          0.88,
+          0.31
+        ],
+        "correlation": 0.808
+      },
+      {
+        "tool": "conference",
+        "periodThumbXY": [
+          172,
+          26
+        ],
+        "normalizedLiveXY": [
+          171.76,
+          26.31
+        ],
+        "deltaThumbnailPx": [
+          -0.24,
+          0.31
+        ],
+        "correlation": 0.823
+      }
+    ],
+    "paneEdges": {
+      "order": [
+        "historyTop",
+        "historyBottom",
+        "entryTop",
+        "entryBottom"
+      ],
+      "approximatePeriodY": [
+        57,
+        111.5,
+        137,
+        154.5
+      ],
+      "normalizedLiveY": [
+        48.23,
+        113.74,
+        133.84,
+        158.35
+      ],
+      "deltaThumbnailPx": [
+        -8.77,
+        2.24,
+        -3.16,
+        3.85
+      ]
+    }
+  },
+  "11": {
+    "referenceCrop": [
+      0,
+      0,
+      250,
+      64
+    ],
+    "displayWidthRatio": 0.5,
+    "estimatedGlyphScale": 0.485,
+    "landmarks": [
+      {
+        "tool": "video",
+        "periodThumbXY": [
+          13,
+          26
+        ],
+        "normalizedLiveXY": [
+          13.0,
+          26.5
+        ],
+        "deltaThumbnailPx": [
+          0.0,
+          0.5
+        ],
+        "correlation": 0.951
+      },
+      {
+        "tool": "voice",
+        "periodThumbXY": [
+          46,
+          26
+        ],
+        "normalizedLiveXY": [
+          46.5,
+          26.0
+        ],
+        "deltaThumbnailPx": [
+          0.5,
+          0.0
+        ],
+        "correlation": 0.887
+      },
+      {
+        "tool": "imv",
+        "periodThumbXY": [
+          166,
+          26
+        ],
+        "normalizedLiveXY": [
+          169.5,
+          27.0
+        ],
+        "deltaThumbnailPx": [
+          3.5,
+          1.0
+        ],
+        "correlation": 0.898
+      },
+      {
+        "tool": "activities",
+        "periodThumbXY": [
+          202,
+          26
+        ],
+        "normalizedLiveXY": [
+          202.0,
+          26.5
+        ],
+        "deltaThumbnailPx": [
+          0.0,
+          0.5
+        ],
+        "correlation": 0.9
+      },
+      {
+        "tool": "photos",
+        "periodThumbXY": [
+          229,
+          28
+        ],
+        "normalizedLiveXY": [
+          227.0,
+          28.0
+        ],
+        "deltaThumbnailPx": [
+          -2.0,
+          0.0
+        ],
+        "correlation": 0.877
+      }
+    ],
+    "paneEdges": {
+      "order": [
+        "historyTop",
+        "historyBottom",
+        "entryTop",
+        "entryBottom"
+      ],
+      "approximatePeriodY": [
+        65,
+        184.5,
+        200.5,
+        224
+      ],
+      "normalizedLiveY": [
+        64.0,
+        195.5,
+        211.5,
+        234.5
+      ],
+      "deltaThumbnailPx": [
+        -1.0,
+        11.0,
+        11.0,
+        10.5
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<theme app="Y!Msgr" version="2" >
+  <section caption="true" id="TabbedIMHost" composited="false" height="500" width="480" resizable="true" icon="im.ico">
+    <dockpanel id="root" dock="fill" backcolor="mainwndbackcolor" minheight="450">
+      <!-- Status bar -->
+      <dockpanel id="TabbedIMWnd.IMWndStatusBar" width="100%" dock="bottom" margin="4,2,0,0" spacersize="0" backcolor="tablist_bkgnd">
+        <dockpanel id="TabbedIMWnd.IMWndStatusBarIcon" dock="right" margin="0,0,0,0" spacersize="0">
+          <image id="TabbedIMWnd.StatusBarSizeIcon" imagefile="..\images\resize_ctrl.png" align_y="bottom" show="visible" dock="right" />
+        </dockpanel>
+        <dockpanel id="TabbedIMWnd.IMWndStatusBarTop" width="100%" dock="top" clipedge="right" margin="0,0,0,2" spacersize="0">
+          <label id="TabbedIMWnd.StatusBarTag" dock="left" font="defaultfontnormal" alpha="107" textalign_x="left" textalign_y="center" textcolor="textadcolor" />
+          <dockpanel id="spacer" width="5" />
+          <label id="TabbedIMWnd.StatusBar" dock="left" optional="true" clipmode="clip" enableclick="true"  handcursor="true" alpha="175" font="defaultfontbold" font_hover="defaultfontboldunderline" textalign_x="left" textalign_y="center" textcolor="textadcolor" />
+          <label id="TabbedIMWnd.StatusBarGap" dock="left" optional="true" clipmode="hide" text="  " enableclick="true" font="defaultfontbold" textalign_x="left" textalign_y="center" />
+          <label id="TabbedIMWnd.StatusBarUrl" dock="left" optional="true" clipmode="hide" enableclick="true"  handcursor="true" alpha="175" font="defaultfontnormal" font_hover="defaultfontunderline" textalign_x="left" textalign_y="center" textcolor="textadcolor" />
+        </dockpanel>
+        <dockpanel id="TabbedIMWnd.IMWndStatusBarBottom" width="100%" dock="fill" margin="0,0,0,2" spacersize="3" show="hidden">
+          <label id="TabbedIMWnd.StatusBarUrl2" dock="left" enableclick="true"  handcursor="true" alpha="175" font="defaultfontnormal" font_hover="defaultfontunderline" textalign_x="left" textalign_y="center" textcolor="textadcolor" />
+        </dockpanel>
+      </dockpanel>
+      <!-- Tab control -->
+      <customcontrol id="TabbedIMWnd.TabControl" show="visible" drawborder="false" minwidth="320" width="100%" height="27" dock="bottom" />
+    </dockpanel>
+  </section>
+</theme>

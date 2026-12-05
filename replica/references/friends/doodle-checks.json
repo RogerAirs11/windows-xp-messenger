@@ -1,0 +1,15 @@
+{
+  "backend": "Local workerd, three separate browser profiles",
+  "checks": [
+    "Two independent accounts draw simultaneous red/blue strokes and see each other\u2019s in-flight crayon before pen-up; committed paths, widths and order converge; a third member does not see the page",
+    "The same page survives refresh, a different client version and leaving/returning to Doodle; text chat stays separate and retrying a stroke does not duplicate it",
+    "Erase propagates during a stroke; obsolete pen-up cannot redraw it. Out-of-palette, blocked and wrong-scene writes are refused; Hearts and Fish Tank Buzz arrive on both ends.",
+    "The same question yields the same Crystal Ball answer on both screens with exactly one real chat message. Remote typing, send and Buzz trigger the Garfield search, snack and mouse on the other screen.",
+    "The page is limited to the newest 96 strokes in storage and on both clients",
+    "Native Sign Out cancel keeps the live session; confirmation revokes the cookie, returns to the same edition\u2019s recovery screen, and the personal key restores the account and its page"
+  ],
+  "jsErrors": [],
+  "servedHTML": "11cb20234f6a8af2d2d1b2ff16c2320059b91f29f5300cdacc4298cc9163ba1e",
+  "clientSha256": "54439a0dbe5c7e5f83598db3d706231c3d8ad8230f6996a8666e080fceb66f68",
+  "workerSha256": "b63c1945fae04788dc4fc034e04916e23b863173a3178ee464cd812fd3fb151b"
+}

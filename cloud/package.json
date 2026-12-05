@@ -1,0 +1,20 @@
+{
+  "name": "messenger-friends-club",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets": "python3 prepare.py",
+    "predev": "npm run assets",
+    "dev": "wrangler dev --local",
+    "predeploy": "npm run assets",
+    "deploy": "wrangler deploy",
+    "check": "node --check worker.js",
+    "preview": "wrangler dev --local --var LOCAL_PLAYGROUND:1",
+    "prepreview": "npm run assets",
+    "check:config": "node verify-config.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.61.1"
+  }
+}

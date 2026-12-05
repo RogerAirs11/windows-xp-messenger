@@ -1,0 +1,13 @@
+[
+  "Three distinct open apps, named shortcuts, separate task and tray entries",
+  "5.6 native menus, status, YView tabs, Add a Friend wizard, separate roster",
+  "11.5 profile/status feed, list options, filtering and native seven-slot skin picker",
+  "Separate 5.6 IMs, true 11.5 bottom tabs, per-tab drafts, private archives, reply and BUZZ",
+  "Sign-in/out and roster edits stay inside their own release",
+  "Release-specific About boxes and shipping 8.0 Indigo/Maverick skin switch",
+  "Independent minimize/maximize, drag resize, close and relaunch all three",
+  "Nonoverlapping row/stack arrangements tested down to 512px; 390/320px accessible cascade",
+  "All seven routines, disc motion/pause, first-edition isolation and audio handoff",
+  "Reduced motion, all images local, zero remote requests or JavaScript errors",
+  "Viewer-style opaque sandbox: all three launch and Add works without storage"
+]

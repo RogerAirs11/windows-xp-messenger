@@ -1,0 +1,90 @@
+{
+  "tool": "angr 10.0.8",
+  "purpose": "UI evidence only; VAs refer to preferred image base; proprietary binaries not included",
+  "clients": {
+    "five": {
+      "exe": "YPager.exe",
+      "sha256": "3310ec40b125eef71165d6c4ca41683d66bc1544a71570f80ccaa099cd41143b",
+      "preferredBase": "0x400000",
+      "functions": {
+        "menu_append": {
+          "va": "0x47091d",
+          "rva": "0x7091d",
+          "blocks": 14,
+          "pseudocodeLines": 56,
+          "pseudocodeSha256": "44161b4317c3dcf6d6573209591125b8cb964c6d66f406179dafdee5591f6dfb"
+        },
+        "menu_measure": {
+          "va": "0x470a30",
+          "rva": "0x70a30",
+          "blocks": 5,
+          "pseudocodeLines": 12,
+          "pseudocodeSha256": "9329c02041748e7b7b56f07e697cc5c6135725a56ee444b29fb155a3156009fc"
+        }
+      }
+    },
+    "eight": {
+      "exe": "YahooMessenger.exe",
+      "sha256": "d3c89262eec09c40ec03fbc2c24cd00ed0e3ad42fde89c3534f84300be2a2855",
+      "preferredBase": "0x400000",
+      "functions": {
+        "menu_append": {
+          "va": "0x6a9cd6",
+          "rva": "0x2a9cd6",
+          "blocks": 55,
+          "pseudocodeLines": 262,
+          "pseudocodeSha256": "714b35476ecffd1c40b579c1c99350847f3f6683b96b2bb43eac48feadc40b51"
+        },
+        "menu_measure": {
+          "va": "0x6aa028",
+          "rva": "0x2aa028",
+          "blocks": 27,
+          "pseudocodeLines": 185,
+          "pseudocodeSha256": "bfa25cd12fe0abae2ffbf4e373fff90c46b3001383ced6a6df28ddeb2f0f767f"
+        }
+      }
+    },
+    "eleven": {
+      "exe": "YahooMessenger.exe",
+      "sha256": "22a9710b84873622eb1027552f3e7cc3e054ff367010149822f476a143556335",
+      "preferredBase": "0x400000",
+      "functions": {
+        "tab_placement": {
+          "va": "0x774aaa",
+          "rva": "0x374aaa",
+          "blocks": 40,
+          "pseudocodeLines": 99,
+          "pseudocodeSha256": "829359d944fdacbc6e0811bb46ba928b797f05b710ac2e0e17ec63e760c9a6b4"
+        },
+        "tab_close_hit_box": {
+          "va": "0x772af8",
+          "rva": "0x372af8",
+          "blocks": 5,
+          "pseudocodeLines": 46,
+          "pseudocodeSha256": "a803d6eb12ba06e5038e0767a968f1df6402118eab4c2ad39fc2e8bdb6acf264"
+        },
+        "tab_pointer": {
+          "va": "0x772b3d",
+          "rva": "0x372b3d",
+          "blocks": 20,
+          "pseudocodeLines": 101,
+          "pseudocodeSha256": "44097f678e1fe1a27916477d4734f94d91f0db0b22aee1f269907ab32bbeba82"
+        },
+        "tab_wnd_messages": {
+          "va": "0x7735eb",
+          "rva": "0x3735eb",
+          "blocks": 28,
+          "pseudocodeLines": 52,
+          "pseudocodeSha256": "53f7fe508678f11c2b153e8d41005a6c5ac79ec047a47ba649e09659291f789c"
+        },
+        "select_hidden_tab": {
+          "va": "0x775c22",
+          "rva": "0x375c22",
+          "blocks": 26,
+          "pseudocodeLines": 109,
+          "pseudocodeSha256": "dfe574ff91c3ee245d595be9c2b904dcdc1bba57131b78c4829a1c2a86f588ca"
+        }
+      }
+    }
+  }
+}

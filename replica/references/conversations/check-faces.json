@@ -1,0 +1,33 @@
+{
+  "build": "b06b0652f1839963c78e54e515a4d88ba62d37d7e2131451b5498550fa16acab",
+  "report": {
+    "releases": {
+      "5": {
+        "pages": 2,
+        "visitedGIFs": 64,
+        "testedAliases": 91
+      },
+      "8": {
+        "pages": 3,
+        "visitedGIFs": 88,
+        "testedAliases": 107
+      },
+      "11": {
+        "pages": 3,
+        "visitedGIFs": 117,
+        "testedAliases": 164
+      }
+    },
+    "UnicodePagesVisited": 99,
+    "uniqueUnicodeSequences": 3944,
+    "YahooGIFRenderedFrameHashes": 12,
+    "checked": [
+      "every installed picker page, alias and both web extras",
+      "caret insertion, recent items, group filtering and search",
+      "actual moving pixels / reduced-motion still frame",
+      "99 Unicode pages in order, working atlas glyph in transcript"
+    ]
+  },
+  "externalRequests": [],
+  "jsErrors": []
+}

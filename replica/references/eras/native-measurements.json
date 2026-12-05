@@ -1,0 +1,95 @@
+{
+  "5": {
+    "5-button-message": {
+      "x": 6,
+      "y": 52,
+      "resourceSize": [
+        48,
+        34
+      ],
+      "opaquePixels": 351,
+      "exactOpaqueFraction": 1.0
+    },
+    "5-button-chat": {
+      "x": 55,
+      "y": 52,
+      "resourceSize": [
+        48,
+        34
+      ],
+      "opaquePixels": 353,
+      "exactOpaqueFraction": 1.0
+    },
+    "5-button-mobile": {
+      "x": 104,
+      "y": 52,
+      "resourceSize": [
+        48,
+        34
+      ],
+      "opaquePixels": 286,
+      "exactOpaqueFraction": 1.0
+    },
+    "5-button-add": {
+      "x": 153,
+      "y": 52,
+      "resourceSize": [
+        48,
+        34
+      ],
+      "opaquePixels": 365,
+      "exactOpaqueFraction": 1.0
+    }
+  },
+  "11": {
+    "11-yahoo-messenger": {
+      "x": 10,
+      "y": 7,
+      "resourceSize": [
+        161,
+        17
+      ],
+      "opaquePixels": 262,
+      "exactOpaqueFraction": 1.0
+    },
+    "11-addbuddy": {
+      "x": 10,
+      "y": 136,
+      "resourceSize": [
+        17,
+        17
+      ],
+      "opaquePixels": 171,
+      "exactOpaqueFraction": 1.0
+    },
+    "11-dialpadicon-1": {
+      "x": 36,
+      "y": 136,
+      "resourceSize": [
+        17,
+        17
+      ],
+      "opaquePixels": 0,
+      "exactOpaqueFraction": null,
+      "meanChannelErrorAfterAlphaCompositing": 0.318
+    },
+    "MePanel": [
+      2,
+      44,
+      296,
+      59
+    ],
+    "two tabs": [
+      2,
+      103,
+      296,
+      28
+    ],
+    "search strip": [
+      2,
+      131,
+      296,
+      26
+    ]
+  }
+}

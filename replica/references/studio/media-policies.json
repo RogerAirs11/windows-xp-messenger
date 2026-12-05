@@ -1,0 +1,12 @@
+{
+  "standalone": "95559dcf6f59b70408760501f7a4fc0e841c0b648362ee5063b34cff2b02bc53",
+  "combined": "b06b0652f1839963c78e54e515a4d88ba62d37d7e2131451b5498550fa16acab",
+  "checks": [
+    "The local 387-byte launcher opens the adjacent offline desktop, preserves #ims and hides the edition switch.",
+    "With no open conversation, a live arrival plays in a dismissible notice without opening a chat.",
+    "An arrival during a dormant desktop is neither played nor queued for later.",
+    "After an injected browser autoplay refusal, the original card stays in history; a click plays it without resending."
+  ],
+  "externalRequests": [],
+  "jsErrors": []
+}

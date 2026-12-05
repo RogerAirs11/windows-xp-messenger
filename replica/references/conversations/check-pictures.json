@@ -1,0 +1,479 @@
+{
+  "build": "b06b0652f1839963c78e54e515a4d88ba62d37d7e2131451b5498550fa16acab",
+  "report": {
+    "geometry": {
+      "8": [
+        {
+          "windowWidth": 464,
+          "historyWidthReturned": 104,
+          "modes": {
+            "period": {
+              "log": [
+                6,
+                120,
+                348,
+                95
+              ],
+              "entry": [
+                6,
+                265,
+                294,
+                61
+              ]
+            },
+            "compact": {
+              "log": [
+                6,
+                135,
+                452,
+                106
+              ],
+              "entry": [
+                6,
+                289,
+                399,
+                40
+              ],
+              "square": 32,
+              "outerGutters": [
+                5,
+                5
+              ]
+            },
+            "names": {
+              "log": [
+                6,
+                123,
+                452,
+                118
+              ],
+              "entry": [
+                6,
+                289,
+                399,
+                40
+              ]
+            }
+          }
+        },
+        {
+          "windowWidth": 390,
+          "historyWidthReturned": 104,
+          "modes": {
+            "period": {
+              "log": [
+                6,
+                120,
+                274,
+                95
+              ],
+              "entry": [
+                6,
+                265,
+                220,
+                61
+              ]
+            },
+            "compact": {
+              "log": [
+                6,
+                135,
+                378,
+                106
+              ],
+              "entry": [
+                6,
+                289,
+                325,
+                40
+              ],
+              "square": 32,
+              "outerGutters": [
+                5,
+                5
+              ]
+            },
+            "names": {
+              "log": [
+                6,
+                123,
+                378,
+                118
+              ],
+              "entry": [
+                6,
+                289,
+                325,
+                40
+              ]
+            }
+          }
+        },
+        {
+          "windowWidth": 320,
+          "historyWidthReturned": 72,
+          "modes": {
+            "period": {
+              "log": [
+                6,
+                120,
+                236,
+                118
+              ],
+              "entry": [
+                6,
+                288,
+                182,
+                38
+              ]
+            },
+            "compact": {
+              "log": [
+                6,
+                135,
+                308,
+                106
+              ],
+              "entry": [
+                6,
+                289,
+                255,
+                40
+              ],
+              "square": 28,
+              "outerGutters": [
+                2,
+                2
+              ]
+            },
+            "names": {
+              "log": [
+                6,
+                123,
+                308,
+                118
+              ],
+              "entry": [
+                6,
+                289,
+                255,
+                40
+              ]
+            }
+          }
+        },
+        {
+          "windowWidth": 292,
+          "historyWidthReturned": 72,
+          "modes": {
+            "period": {
+              "log": [
+                6,
+                120,
+                208,
+                118
+              ],
+              "entry": [
+                6,
+                288,
+                154,
+                38
+              ]
+            },
+            "compact": {
+              "log": [
+                6,
+                135,
+                280,
+                106
+              ],
+              "entry": [
+                6,
+                289,
+                227,
+                40
+              ],
+              "square": 28,
+              "outerGutters": [
+                2,
+                2
+              ]
+            },
+            "names": {
+              "log": [
+                6,
+                123,
+                280,
+                118
+              ],
+              "entry": [
+                6,
+                289,
+                227,
+                40
+              ]
+            }
+          }
+        }
+      ],
+      "11": [
+        {
+          "windowWidth": 480,
+          "historyWidthReturned": 102,
+          "modes": {
+            "period": {
+              "log": [
+                5,
+                128,
+                368,
+                261
+              ],
+              "entry": [
+                11,
+                424,
+                301,
+                40
+              ]
+            },
+            "compact": {
+              "log": [
+                5,
+                146,
+                470,
+                243
+              ],
+              "entry": [
+                11,
+                424,
+                403,
+                40
+              ],
+              "square": 32,
+              "outerGutters": [
+                5,
+                5
+              ]
+            },
+            "names": {
+              "log": [
+                5,
+                134,
+                470,
+                255
+              ],
+              "entry": [
+                11,
+                424,
+                403,
+                40
+              ]
+            }
+          }
+        },
+        {
+          "windowWidth": 390,
+          "historyWidthReturned": 102,
+          "modes": {
+            "period": {
+              "log": [
+                5,
+                128,
+                278,
+                261
+              ],
+              "entry": [
+                11,
+                424,
+                211,
+                40
+              ]
+            },
+            "compact": {
+              "log": [
+                5,
+                146,
+                380,
+                243
+              ],
+              "entry": [
+                11,
+                424,
+                313,
+                40
+              ],
+              "square": 32,
+              "outerGutters": [
+                5,
+                5
+              ]
+            },
+            "names": {
+              "log": [
+                5,
+                134,
+                380,
+                255
+              ],
+              "entry": [
+                11,
+                424,
+                313,
+                40
+              ]
+            }
+          }
+        },
+        {
+          "windowWidth": 320,
+          "historyWidthReturned": 70,
+          "modes": {
+            "period": {
+              "log": [
+                5,
+                128,
+                240,
+                261
+              ],
+              "entry": [
+                11,
+                424,
+                173,
+                40
+              ]
+            },
+            "compact": {
+              "log": [
+                5,
+                146,
+                310,
+                243
+              ],
+              "entry": [
+                11,
+                424,
+                243,
+                40
+              ],
+              "square": 28,
+              "outerGutters": [
+                2,
+                2
+              ]
+            },
+            "names": {
+              "log": [
+                5,
+                134,
+                310,
+                255
+              ],
+              "entry": [
+                11,
+                424,
+                243,
+                40
+              ]
+            }
+          }
+        },
+        {
+          "windowWidth": 292,
+          "historyWidthReturned": 70,
+          "modes": {
+            "period": {
+              "log": [
+                5,
+                128,
+                212,
+                261
+              ],
+              "entry": [
+                11,
+                424,
+                145,
+                40
+              ]
+            },
+            "compact": {
+              "log": [
+                5,
+                146,
+                282,
+                243
+              ],
+              "entry": [
+                11,
+                424,
+                215,
+                40
+              ],
+              "square": 28,
+              "outerGutters": [
+                2,
+                2
+              ]
+            },
+            "names": {
+              "log": [
+                5,
+                134,
+                282,
+                255
+              ],
+              "entry": [
+                11,
+                424,
+                215,
+                40
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "cropSamplesWH_RGBtop": {
+      "8": [
+        [
+          192,
+          192,
+          23,
+          185,
+          101
+        ],
+        [
+          192,
+          192,
+          255,
+          255,
+          255
+        ]
+      ],
+      "11": [
+        [
+          192,
+          192,
+          23,
+          185,
+          101
+        ],
+        [
+          192,
+          192,
+          255,
+          255,
+          255
+        ]
+      ]
+    },
+    "checked": [
+      "equal squares, aligned tops and outside gutters",
+      "normal/390/320/292px windows",
+      "compact / original / names only",
+      "F7 / F8 and contact isolation",
+      "file import, fill vs fit, Cancel rolls back, OK survives reload",
+      "5.6 has no later picture or Audible controls"
+    ]
+  },
+  "externalRequests": [],
+  "jsErrors": []
+}

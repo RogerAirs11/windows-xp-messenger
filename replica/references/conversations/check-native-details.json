@@ -1,0 +1,69 @@
+{
+  "build": "b06b0652f1839963c78e54e515a4d88ba62d37d7e2131451b5498550fa16acab",
+  "skins": [
+    "purple",
+    "clouds",
+    "ice",
+    "rose",
+    "back-to-school",
+    "glossy-berry",
+    "glossy-blue",
+    "graffiti",
+    "green-fantasia",
+    "mystic-black",
+    "racer",
+    "ruby-red",
+    "silver",
+    "sky-blue",
+    "stripes",
+    "twinkle-pink",
+    "violet-flame",
+    "wood"
+  ],
+  "checks": [
+    "real delayed reply sets new-message cap; selection clears unread",
+    "pointer drag/drop reverses tab order without losing the current draft",
+    "every skin in the original picker updates the open IM and palette border to its extracted color",
+    "320 and 390 px viewports: last tile selectable in both period and extended shelves in all three clients"
+  ],
+  "narrowCases_version_screen_period_extended": [
+    [
+      5,
+      320,
+      240,
+      310
+    ],
+    [
+      8,
+      320,
+      313,
+      310
+    ],
+    [
+      11,
+      320,
+      280,
+      310
+    ],
+    [
+      5,
+      390,
+      240,
+      355
+    ],
+    [
+      8,
+      390,
+      326,
+      355
+    ],
+    [
+      11,
+      390,
+      280,
+      355
+    ]
+  ],
+  "externalRequests": [],
+  "jsErrors": []
+}

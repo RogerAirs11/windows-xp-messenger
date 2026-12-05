@@ -1,0 +1,353 @@
+{
+  "groups": [
+    "5.6: native toolbar faces, recipient switching, format and emoticon insertion, local reply and BUZZ",
+    "8.0: six matched toolbar glyphs, independent portraits, saved transcript, inline F3 history, draft, BUZZ and editor",
+    "11.5: 480\u00d7564 tall default, XML toolbar and tab sizes, Blue Clouds glyphs, paint states, unread and closeable bottom tabs, per-tab drafts",
+    "Compare IM Windows: all three reachable at 320\u20131440 px, no cropped Send buttons",
+    "Real scrollbar, reduced motion, comparison deep link, edition handoff, opaque iframe, zero external requests or JS errors"
+  ],
+  "measurements": {
+    "5": {
+      ".im5-tools [data-act=file] img": {
+        "bounds": [
+          5,
+          54,
+          48,
+          34
+        ],
+        "opaquePixels": 380,
+        "exactFraction": 1.0
+      },
+      ".im5-tools [data-act=webcam] img": {
+        "bounds": [
+          54,
+          54,
+          48,
+          34
+        ],
+        "opaquePixels": 356,
+        "exactFraction": 1.0
+      },
+      ".im5-tools [data-act=voice] img": {
+        "bounds": [
+          103,
+          54,
+          48,
+          34
+        ],
+        "opaquePixels": 230,
+        "exactFraction": 1.0
+      },
+      ".im5-tools [data-act=invite] img": {
+        "bounds": [
+          152,
+          54,
+          48,
+          34
+        ],
+        "opaquePixels": 448,
+        "exactFraction": 1.0
+      },
+      ".im5-tools [data-act=ignore] img": {
+        "bounds": [
+          201,
+          54,
+          48,
+          34
+        ],
+        "opaquePixels": 366,
+        "exactFraction": 1.0
+      }
+    },
+    "8": {
+      ".im8-tools [data-act=plugin] .im8-glyph": {
+        "bounds": [
+          96,
+          55,
+          32,
+          24
+        ],
+        "opaquePixels": 517,
+        "exactFraction": 1.0
+      },
+      ".im8-tools [data-act=webcam] .im8-glyph": {
+        "bounds": [
+          149,
+          55,
+          32,
+          24
+        ],
+        "opaquePixels": 405,
+        "exactFraction": 1.0
+      },
+      ".im8-tools [data-act=games] .im8-glyph": {
+        "bounds": [
+          201,
+          55,
+          32,
+          24
+        ],
+        "opaquePixels": 417,
+        "exactFraction": 1.0
+      },
+      ".im8-tools [data-act=file] .im8-glyph": {
+        "bounds": [
+          254,
+          55,
+          32,
+          24
+        ],
+        "opaquePixels": 484,
+        "exactFraction": 1.0
+      },
+      ".im8-tools [data-act=photos] .im8-glyph": {
+        "bounds": [
+          307,
+          55,
+          32,
+          24
+        ],
+        "opaquePixels": 470,
+        "exactFraction": 1.0
+      },
+      ".im8-tools [data-act=conference] .im8-glyph": {
+        "bounds": [
+          359,
+          55,
+          32,
+          24
+        ],
+        "opaquePixels": 529,
+        "exactFraction": 1.0
+      }
+    },
+    "8 adjacent": {
+      "[data-act=sms] img": {
+        "bounds": [
+          388,
+          99,
+          20,
+          20
+        ],
+        "opaquePixels": 167,
+        "exactFraction": 1.0
+      },
+      "[data-act=mail] img": {
+        "bounds": [
+          412,
+          99,
+          20,
+          20
+        ],
+        "opaquePixels": 187,
+        "exactFraction": 1.0
+      },
+      "[data-act=peerimg] img": {
+        "bounds": [
+          437,
+          100,
+          16,
+          16
+        ],
+        "opaquePixels": 196,
+        "exactFraction": 1.0
+      },
+      "[data-act=selfimg] img": {
+        "bounds": [
+          334,
+          293,
+          16,
+          16
+        ],
+        "opaquePixels": 196,
+        "exactFraction": 1.0
+      }
+    },
+    "8 states": {
+      ".im8-tools [data-act=games]:hover .im8-glyph": {
+        "bounds": [
+          201,
+          55,
+          32,
+          24
+        ],
+        "opaquePixels": 417,
+        "exactFraction": 1.0
+      }
+    },
+    "8 Maverick": {
+      ".im8-tools [data-act=games] .im8-glyph": {
+        "bounds": [
+          201,
+          55,
+          32,
+          24
+        ],
+        "opaquePixels": 417,
+        "exactFraction": 1.0
+      }
+    },
+    "11": {
+      ".im11-tools": [
+        3,
+        47,
+        492,
+        57
+      ],
+      ".im11-strip": [
+        5,
+        396,
+        388,
+        24
+      ],
+      ".im11-tabs": [
+        3,
+        471,
+        492,
+        27
+      ],
+      ".im11-compose": [
+        5,
+        423,
+        388,
+        46
+      ],
+      ".im-send": [
+        337,
+        431,
+        50,
+        30
+      ],
+      ".im-buddy-pic": [
+        396,
+        131,
+        96,
+        96
+      ],
+      ".im-my-pic": [
+        396,
+        370,
+        96,
+        96
+      ],
+      ".im11-tools [data-act=video] .e-sprite": {
+        "bounds": [
+          26,
+          53,
+          24,
+          31
+        ],
+        "opaquePixels": 478,
+        "exactFraction": 1.0
+      },
+      ".im11-tools [data-act=voice] .e-sprite": {
+        "bounds": [
+          93,
+          52,
+          21,
+          32
+        ],
+        "opaquePixels": 336,
+        "exactFraction": 1.0
+      },
+      ".im11-tools [data-act=imv] .e-sprite": {
+        "bounds": [
+          339,
+          54,
+          43,
+          30
+        ],
+        "opaquePixels": 340,
+        "exactFraction": 1.0
+      },
+      ".im11-tools [data-act=activities] .e-sprite": {
+        "bounds": [
+          404,
+          53,
+          33,
+          31
+        ],
+        "opaquePixels": 333,
+        "exactFraction": 1.0
+      },
+      ".im11-tools [data-act=photos] .e-sprite": {
+        "bounds": [
+          454,
+          56,
+          32,
+          28
+        ],
+        "opaquePixels": 660,
+        "exactFraction": 1.0
+      }
+    },
+    "11 hover": {
+      ".im11-tools [data-act=photos]:hover .e-sprite": {
+        "bounds": [
+          454,
+          56,
+          32,
+          28
+        ],
+        "opaquePixels": 660,
+        "exactFraction": 1.0
+      }
+    }
+  },
+  "panes": {
+    "5": {
+      "history": [
+        4,
+        117,
+        416,
+        154
+      ],
+      "entry": [
+        4,
+        300,
+        360,
+        40
+      ],
+      "window": [
+        424,
+        372
+      ]
+    },
+    "8": {
+      "history": [
+        6,
+        120,
+        452,
+        163
+      ],
+      "entry": [
+        6,
+        333,
+        294,
+        61
+      ],
+      "window": [
+        464,
+        418
+      ]
+    },
+    "11": {
+      "history": [
+        5,
+        128,
+        388,
+        263
+      ],
+      "entry": [
+        5,
+        423,
+        388,
+        46
+      ],
+      "window": [
+        500,
+        502
+      ]
+    }
+  }
+}

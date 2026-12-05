@@ -1,0 +1,45 @@
+{
+  "strawberry-short-stack": {
+    "frames": 80,
+    "uniqueDecodedImages": 80,
+    "movingProp": "parcel",
+    "distinctPropTransforms": 80,
+    "loopMs": 3460,
+    "bytes": 1940020,
+    "sha256": "4847e0e0febefa2a8ff181921663c076bbab4ae171e67d5b2a25396861687350"
+  },
+  "paper-plane-post": {
+    "frames": 80,
+    "uniqueDecodedImages": 80,
+    "movingProp": "parcel",
+    "distinctPropTransforms": 80,
+    "loopMs": 3460,
+    "bytes": 1835548,
+    "sha256": "e56d63ff906db60fc9b5792c6a9545e0ab982f3557fe4ea738456cac56eb6231"
+  },
+  "the-firefly-jar": {
+    "frames": 80,
+    "uniqueDecodedImages": 80,
+    "movingProp": "bug0",
+    "distinctPropTransforms": 80,
+    "loopMs": 3460,
+    "bytes": 1746935,
+    "sha256": "97530f44f2162fc5b3adb4085be8afd178d534c3cc4f55133e56450d405e7325"
+  },
+  "green-hill-after-school": {
+    "frames": 224,
+    "uniqueDecodedImages": 224,
+    "movingProp": "ring0",
+    "loopMs": 13820,
+    "bytes": 2718344,
+    "sha256": "fc4bcf5f04e8125eee305d06c52001ce1656708d8e45138e900c8a70759b9ac1"
+  },
+  "one-more-crate": {
+    "frames": 224,
+    "uniqueDecodedImages": 224,
+    "movingProp": "box",
+    "loopMs": 13820,
+    "bytes": 3272846,
+    "sha256": "b48ca2f2909e5138a68fd075ff8437601d59e1246ad9e38d7bcdbcc1614a6659"
+  }
+}
